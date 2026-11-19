@@ -1,7 +1,24 @@
 <?php
 
+use App\Http\Controllers\LoanController;
+use App\Http\Controllers\AuthController;
+use App\Http\Controllers\BookController;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
+
+Route::post('login', [AuthController::class, 'login']);
+
+Route::apiResource('books', BookController::class)->only(['index', 'show']);
+
+Route::middleware('auth:sanctum')->group(function () {
+    Route::post('/logout', [AuthController::class, 'logout']);
+    Route::apiResource('books', BookController::class)->except(['index', 'show']);
+
+    Route::get('/loans', [LoanController::class, 'index']);
+    Route::post('/books/{book}/borrow',[LoanController::class, 'borrow']);
+    Route::post('loans/{loan}/return', [LoanController::class, 'returnBook']);
+});
+
 
 Route::get('/user', function (Request $request) {
     return $request->user();
