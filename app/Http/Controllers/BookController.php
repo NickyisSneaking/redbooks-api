@@ -10,13 +10,53 @@ use Illuminate\Http\Request;
 class BookController extends Controller
 {
     /**
-     * Display a listing of the resource.
+     * List books.
+     * 
+     * Public. Supports search, sorting and pagination
+     * 
+     * @unauthenticated
+     * @queryParam title string Search by title. Example: clean
+     * @queryParam author string Search by author. Example: martin
+     * @queryParam available boolean Only books with copies left. Example: true
+     * @queryParam sort string Comma-seperated fields, prefix with - descending. Example: -title,author
+     * @queryParam per_page integer Items per page (max 50). Example: 10
      */
-    public function index()
-    {
-        //book index
-        return BookResource::collection(Book::paginate(10));
+   public function index(Request $request)
+{
+    $request->validate([
+        'per_page' => 'nullable|integer|min:1|max:50',
+    ]);
+
+    $query = Book::query();
+
+    if ($request->filled('title')) {
+        $query->where('title', 'like', '%'.$request->query('title').'%');
     }
+
+    if ($request->filled('author')) {
+        $query->where('author', 'like', '%'.$request->query('author').'%');
+    }
+
+    if ($request->boolean('available')) {
+        $query->where('copies', '>', 0);
+    }
+
+    $allowed = ['title', 'author', 'copies', 'created_at'];
+
+    foreach (array_filter(explode(',', (string) $request->query('sort'))) as $field) {
+        $column = ltrim($field, '-');
+
+        if (in_array($column, $allowed, true)) {
+            $query->orderBy($column, str_starts_with($field, '-') ? 'desc' : 'asc');
+        }
+    }
+
+    $query->orderBy('id');
+
+    return BookResource::collection(
+        $query->paginate($request->integer('per_page', 10))->withQueryString()
+    );
+}
 
     /**
      * Store a newly created resource in storage.

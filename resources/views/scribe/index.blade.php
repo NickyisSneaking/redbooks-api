@@ -75,7 +75,7 @@
                                 <a href="#endpoints-POSTapi-login">POST api/login</a>
                             </li>
                                                                                 <li class="tocify-item level-2" data-unique="endpoints-GETapi-books">
-                                <a href="#endpoints-GETapi-books">Display a listing of the resource.</a>
+                                <a href="#endpoints-GETapi-books">List books.</a>
                             </li>
                                                                                 <li class="tocify-item level-2" data-unique="endpoints-GETapi-books--id-">
                                 <a href="#endpoints-GETapi-books--id-">Display the specified resource.</a>
@@ -287,12 +287,12 @@ You can check the Dev Tools console for debugging information.</code></pre>
         </div>
         </form>
 
-                    <h2 id="endpoints-GETapi-books">Display a listing of the resource.</h2>
+                    <h2 id="endpoints-GETapi-books">List books.</h2>
 
 <p>
 </p>
 
-
+<p>Public. Supports search, sorting and pagination</p>
 
 <span id="example-requests-GETapi-books">
 <blockquote>Example request:</blockquote>
@@ -300,9 +300,13 @@ You can check the Dev Tools console for debugging information.</code></pre>
 
 <div class="bash-example">
     <pre><code class="language-bash">curl --request GET \
-    --get "http://localhost:8000/api/books" \
+    --get "http://localhost:8000/api/books?title=clean&amp;author=martin&amp;available=1&amp;sort=-title%2Cauthor&amp;per_page=10" \
     --header "Content-Type: application/json" \
-    --header "Accept: application/json"</code></pre></div>
+    --header "Accept: application/json" \
+    --data "{
+    \"per_page\": 1
+}"
+</code></pre></div>
 
 
 <div class="javascript-example">
@@ -310,15 +314,29 @@ You can check the Dev Tools console for debugging information.</code></pre>
     "http://localhost:8000/api/books"
 );
 
+const params = {
+    "title": "clean",
+    "author": "martin",
+    "available": "1",
+    "sort": "-title,author",
+    "per_page": "10",
+};
+Object.keys(params)
+    .forEach(key =&gt; url.searchParams.append(key, params[key]));
+
 const headers = {
     "Content-Type": "application/json",
     "Accept": "application/json",
 };
 
+let body = {
+    "per_page": 1
+};
 
 fetch(url, {
     method: "GET",
     headers,
+    body: JSON.stringify(body),
 }).then(response =&gt; response.json());</code></pre></div>
 
 </span>
@@ -337,88 +355,17 @@ access-control-allow-origin: *
  </code></pre></details>         <pre>
 
 <code class="language-json" style="max-height: 300px;">{
-    &quot;data&quot;: [
-        {
-            &quot;id&quot;: 1,
-            &quot;title&quot;: &quot;Laudantium assumenda sunt eos ut.&quot;,
-            &quot;author&quot;: &quot;Prof. Tad Hintz&quot;,
-            &quot;isbn&quot;: &quot;9799841113734&quot;,
-            &quot;copies&quot;: 3
-        },
-        {
-            &quot;id&quot;: 2,
-            &quot;title&quot;: &quot;Veniam quo nulla rem.&quot;,
-            &quot;author&quot;: &quot;Aaliyah Kunde Jr.&quot;,
-            &quot;isbn&quot;: &quot;9787346456951&quot;,
-            &quot;copies&quot;: 4
-        },
-        {
-            &quot;id&quot;: 3,
-            &quot;title&quot;: &quot;Cum unde excepturi qui quis.&quot;,
-            &quot;author&quot;: &quot;Dr. Charlie Kerluke&quot;,
-            &quot;isbn&quot;: &quot;9789526334295&quot;,
-            &quot;copies&quot;: 3
-        },
-        {
-            &quot;id&quot;: 4,
-            &quot;title&quot;: &quot;Quia distinctio officia ratione.&quot;,
-            &quot;author&quot;: &quot;Armando Schamberger&quot;,
-            &quot;isbn&quot;: &quot;9798192732182&quot;,
-            &quot;copies&quot;: 5
-        },
-        {
-            &quot;id&quot;: 5,
-            &quot;title&quot;: &quot;Voluptatum incidunt quod dolorum molestiae.&quot;,
-            &quot;author&quot;: &quot;Prof. Mitchel Skiles&quot;,
-            &quot;isbn&quot;: &quot;9797702966857&quot;,
-            &quot;copies&quot;: 1
-        },
-        {
-            &quot;id&quot;: 6,
-            &quot;title&quot;: &quot;Ut voluptates consequatur.&quot;,
-            &quot;author&quot;: &quot;Krystina Stokes V&quot;,
-            &quot;isbn&quot;: &quot;9794699539514&quot;,
-            &quot;copies&quot;: 2
-        },
-        {
-            &quot;id&quot;: 7,
-            &quot;title&quot;: &quot;Et vel.&quot;,
-            &quot;author&quot;: &quot;Esperanza McCullough&quot;,
-            &quot;isbn&quot;: &quot;9787315945691&quot;,
-            &quot;copies&quot;: 4
-        },
-        {
-            &quot;id&quot;: 8,
-            &quot;title&quot;: &quot;Dolorum impedit optio.&quot;,
-            &quot;author&quot;: &quot;Dr. Andre Hansen DDS&quot;,
-            &quot;isbn&quot;: &quot;9780028815299&quot;,
-            &quot;copies&quot;: 3
-        },
-        {
-            &quot;id&quot;: 9,
-            &quot;title&quot;: &quot;Illo sapiente id.&quot;,
-            &quot;author&quot;: &quot;Norene Senger&quot;,
-            &quot;isbn&quot;: &quot;9784148301519&quot;,
-            &quot;copies&quot;: 1
-        },
-        {
-            &quot;id&quot;: 10,
-            &quot;title&quot;: &quot;Corporis ipsum totam.&quot;,
-            &quot;author&quot;: &quot;Alfonso Adams&quot;,
-            &quot;isbn&quot;: &quot;9785420230404&quot;,
-            &quot;copies&quot;: 4
-        }
-    ],
+    &quot;data&quot;: [],
     &quot;links&quot;: {
-        &quot;first&quot;: &quot;http://localhost:8000/api/books?page=1&quot;,
-        &quot;last&quot;: &quot;http://localhost:8000/api/books?page=3&quot;,
+        &quot;first&quot;: &quot;http://localhost:8000/api/books?title=clean&amp;author=martin&amp;available=1&amp;sort=-title%2Cauthor&amp;per_page=10&amp;page=1&quot;,
+        &quot;last&quot;: &quot;http://localhost:8000/api/books?title=clean&amp;author=martin&amp;available=1&amp;sort=-title%2Cauthor&amp;per_page=10&amp;page=1&quot;,
         &quot;prev&quot;: null,
-        &quot;next&quot;: &quot;http://localhost:8000/api/books?page=2&quot;
+        &quot;next&quot;: null
     },
     &quot;meta&quot;: {
         &quot;current_page&quot;: 1,
-        &quot;from&quot;: 1,
-        &quot;last_page&quot;: 3,
+        &quot;from&quot;: null,
+        &quot;last_page&quot;: 1,
         &quot;links&quot;: [
             {
                 &quot;url&quot;: null,
@@ -427,34 +374,22 @@ access-control-allow-origin: *
                 &quot;active&quot;: false
             },
             {
-                &quot;url&quot;: &quot;http://localhost:8000/api/books?page=1&quot;,
+                &quot;url&quot;: &quot;http://localhost:8000/api/books?title=clean&amp;author=martin&amp;available=1&amp;sort=-title%2Cauthor&amp;per_page=10&amp;page=1&quot;,
                 &quot;label&quot;: &quot;1&quot;,
                 &quot;page&quot;: 1,
                 &quot;active&quot;: true
             },
             {
-                &quot;url&quot;: &quot;http://localhost:8000/api/books?page=2&quot;,
-                &quot;label&quot;: &quot;2&quot;,
-                &quot;page&quot;: 2,
-                &quot;active&quot;: false
-            },
-            {
-                &quot;url&quot;: &quot;http://localhost:8000/api/books?page=3&quot;,
-                &quot;label&quot;: &quot;3&quot;,
-                &quot;page&quot;: 3,
-                &quot;active&quot;: false
-            },
-            {
-                &quot;url&quot;: &quot;http://localhost:8000/api/books?page=2&quot;,
+                &quot;url&quot;: null,
                 &quot;label&quot;: &quot;Next &amp;raquo;&quot;,
-                &quot;page&quot;: 2,
+                &quot;page&quot;: null,
                 &quot;active&quot;: false
             }
         ],
         &quot;path&quot;: &quot;http://localhost:8000/api/books&quot;,
-        &quot;per_page&quot;: 10,
-        &quot;to&quot;: 10,
-        &quot;total&quot;: 21
+        &quot;per_page&quot;: 1,
+        &quot;to&quot;: null,
+        &quot;total&quot;: 0
     }
 }</code>
  </pre>
@@ -530,7 +465,91 @@ You can check the Dev Tools console for debugging information.</code></pre>
     <br>
 <p>Example: <code>application/json</code></p>
             </div>
-                        </form>
+                            <h4 class="fancy-heading-panel"><b>Query Parameters</b></h4>
+                                    <div style="padding-left: 28px; clear: unset;">
+                <b style="line-height: 2;"><code>title</code></b>&nbsp;&nbsp;
+<small>string</small>&nbsp;
+<i>optional</i> &nbsp;
+ &nbsp;
+                <input type="text" style="display: none"
+                              name="title"                data-endpoint="GETapi-books"
+               value="clean"
+               data-component="query">
+    <br>
+<p>Search by title. Example: <code>clean</code></p>
+            </div>
+                                    <div style="padding-left: 28px; clear: unset;">
+                <b style="line-height: 2;"><code>author</code></b>&nbsp;&nbsp;
+<small>string</small>&nbsp;
+<i>optional</i> &nbsp;
+ &nbsp;
+                <input type="text" style="display: none"
+                              name="author"                data-endpoint="GETapi-books"
+               value="martin"
+               data-component="query">
+    <br>
+<p>Search by author. Example: <code>martin</code></p>
+            </div>
+                                    <div style="padding-left: 28px; clear: unset;">
+                <b style="line-height: 2;"><code>available</code></b>&nbsp;&nbsp;
+<small>boolean</small>&nbsp;
+<i>optional</i> &nbsp;
+ &nbsp;
+                <label data-endpoint="GETapi-books" style="display: none">
+            <input type="radio" name="available"
+                   value="1"
+                   data-endpoint="GETapi-books"
+                   data-component="query"             >
+            <code>true</code>
+        </label>
+        <label data-endpoint="GETapi-books" style="display: none">
+            <input type="radio" name="available"
+                   value="0"
+                   data-endpoint="GETapi-books"
+                   data-component="query"             >
+            <code>false</code>
+        </label>
+    <br>
+<p>Only books with copies left. Example: <code>true</code></p>
+            </div>
+                                    <div style="padding-left: 28px; clear: unset;">
+                <b style="line-height: 2;"><code>sort</code></b>&nbsp;&nbsp;
+<small>string</small>&nbsp;
+<i>optional</i> &nbsp;
+ &nbsp;
+                <input type="text" style="display: none"
+                              name="sort"                data-endpoint="GETapi-books"
+               value="-title,author"
+               data-component="query">
+    <br>
+<p>Comma-seperated fields, prefix with - descending. Example: <code>-title,author</code></p>
+            </div>
+                                    <div style="padding-left: 28px; clear: unset;">
+                <b style="line-height: 2;"><code>per_page</code></b>&nbsp;&nbsp;
+<small>integer</small>&nbsp;
+<i>optional</i> &nbsp;
+ &nbsp;
+                <input type="number" style="display: none"
+               step="any"               name="per_page"                data-endpoint="GETapi-books"
+               value="10"
+               data-component="query">
+    <br>
+<p>Items per page (max 50). Example: <code>10</code></p>
+            </div>
+                        <h4 class="fancy-heading-panel"><b>Body Parameters</b></h4>
+        <div style=" padding-left: 28px;  clear: unset;">
+            <b style="line-height: 2;"><code>per_page</code></b>&nbsp;&nbsp;
+<small>integer</small>&nbsp;
+<i>optional</i> &nbsp;
+ &nbsp;
+                <input type="number" style="display: none"
+               step="any"               name="per_page"                data-endpoint="GETapi-books"
+               value="1"
+               data-component="body">
+    <br>
+<p>Must be at least 1. Must not be greater than 50. Example: <code>1</code></p>
+        </div>
+        </form>
 
                     <h2 id="endpoints-GETapi-books--id-">Display the specified resource.</h2>
 
