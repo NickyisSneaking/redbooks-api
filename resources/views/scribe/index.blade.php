@@ -115,7 +115,7 @@
     </ul>
 
     <ul class="toc-footer" id="last-updated">
-        <li>Last updated: November 19, 2026</li>
+        <li>Last updated: November 20, 2026</li>
     </ul>
 </div>
 
@@ -1337,7 +1337,7 @@ access-control-allow-origin: *
  </code></pre></details>         <pre>
 
 <code class="language-json" style="max-height: 300px;">{
-    &quot;message&quot;: &quot;Unauthenticated.&quot;
+    &quot;message&quot;: &quot;Unauthenticated. Please log in.&quot;
 }</code>
  </pre>
     </span>
@@ -1712,7 +1712,7 @@ access-control-allow-origin: *
  </code></pre></details>         <pre>
 
 <code class="language-json" style="max-height: 300px;">{
-    &quot;message&quot;: &quot;Unauthenticated.&quot;
+    &quot;message&quot;: &quot;Unauthenticated. Please log in.&quot;
 }</code>
  </pre>
     </span>

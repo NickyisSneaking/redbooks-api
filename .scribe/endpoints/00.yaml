@@ -493,7 +493,7 @@ endpoints:
       -
         custom: []
         status: 401
-        content: '{"message":"Unauthenticated."}'
+        content: '{"message":"Unauthenticated. Please log in."}'
         headers:
           cache-control: 'no-cache, private'
           content-type: application/json
@@ -619,7 +619,7 @@ endpoints:
       -
         custom: []
         status: 401
-        content: '{"message":"Unauthenticated."}'
+        content: '{"message":"Unauthenticated. Please log in."}'
         headers:
           cache-control: 'no-cache, private'
           content-type: application/json
