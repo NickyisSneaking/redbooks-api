@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\User;
 use App\Models\Book;
 use App\Models\Loan;
 use Illuminate\Http\Request;
@@ -72,5 +73,55 @@ class LoanController extends Controller
 
         return response()->json($loan->load('book'));
     }
+    /**
+ * List a user's loans
+ *
+ * Users see only their own loans. Librarians can see anyone's.
+ *
+ * @authenticated
+ * @queryParam status string Filter by active, returned, or overdue. Example: active
+ */
+public function userLoans(Request $request, User $user)
+{
+    $auth = $request->user();
+
+    if ($auth->role !== 'librarian' && $auth->id !== $user->id) {
+        return response()->json(['message' => 'You are not allowed to do this.'], 403);
+    }
+
+    $status = $request->query('status');
+
+    $loans = $user->loans()
+        ->with('book')
+        ->when($status === 'active', fn ($q) => $q->whereNull('returned_at'))
+        ->when($status === 'returned', fn ($q) => $q->whereNotNull('returned_at'))
+        ->when($status === 'overdue', fn ($q) => $q->whereNull('returned_at')->where('due_at', '<', now()))
+        ->latest()
+        ->paginate(10)
+        ->withQueryString();
+
+    return response()->json($loans);
+}
+
+/**
+ * List a book's loan history
+ *
+ * Librarian only.
+ *
+ * @authenticated
+ */
+public function bookLoans(Request $request, Book $book)
+{
+    if ($request->user()->role !== 'librarian') {
+        return response()->json(['message' => 'You are not allowed to do this.'], 403);
+    }
+
+    $loans = $book->loans()
+        ->with('user:id,name,email')
+        ->latest()
+        ->paginate(10);
+
+    return response()->json($loans);
+}
 
 }

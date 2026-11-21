@@ -13,6 +13,8 @@ Route::apiResource('books', BookController::class)->only(['index', 'show']);
 Route::middleware('auth:sanctum')->group(function () {
     Route::post('/logout', [AuthController::class, 'logout']);
     Route::apiResource('books', BookController::class)->except(['index', 'show']);
+    Route::get('/users/{user}/loans', [LoanController::class, 'userLoans']);
+    Route::get('/books/{book}/loans', [LoanController::class, 'bookLoans']);
 
     Route::get('/loans', [LoanController::class, 'index']);
     Route::post('/books/{book}/borrow',[LoanController::class, 'borrow']);

@@ -11,4 +11,9 @@ class Book extends Model
     use HasFactory;
 
     protected $fillable = ['title', 'author', 'isbn', 'copies'];
+
+    public function loans()
+    {
+        return $this->hasMany(Loan::class);
+    }
 }
