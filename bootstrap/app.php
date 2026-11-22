@@ -1,5 +1,8 @@
 <?php
 
+use Laravel\Sanctum\Exceptions\MissingAbilityException;
+use Laravel\Sanctum\Http\Middleware\CheckAbilities;
+use Laravel\Sanctum\Http\Middleware\CheckForAnyAbility;
 use Symfony\Component\HttpKernel\Exception\AccessDeniedHttpException;
 use Illuminate\Auth\Access\AuthorizationException;
 use Illuminate\Auth\AuthenticationException;
@@ -24,6 +27,10 @@ return Application::configure(basePath: dirname(__DIR__))
          $middleware->redirectGuestsTo(
         fn (Request $request) => $request->is('api/*') ? null : '/'
     );
+    $middleware->alias([
+    'abilities' => CheckAbilities::class,
+    'ability' => CheckForAnyAbility::class,
+]);
 })
     ->withExceptions(function (Exceptions $exceptions): void {
     $exceptions->shouldRenderJsonWhen(
@@ -59,4 +66,10 @@ return Application::configure(basePath: dirname(__DIR__))
             return response()->json(['message' => 'Method not allowed.'], 405);
         }
     });
+    $exceptions->render(function (MissingAbilityException $e, Request $request) {
+    if ($request->is('api/*')) {
+        return response()->json(['message' => 'Your token does not have permission for this action.'], 403);
+    }
+});
+
 })->create();

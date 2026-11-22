@@ -30,10 +30,4 @@ class Loan extends Model
     {
         return $this->belongsTo(User::class);
     }
-
-    public function loans()
-    {
-        return $this->hasMany(Loan::class);
-
-    }
 }
