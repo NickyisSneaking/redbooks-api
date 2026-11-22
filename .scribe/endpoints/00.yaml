@@ -695,14 +695,14 @@ endpoints:
         name: loan_id
         description: 'The ID of the loan.'
         required: true
-        example: 1
+        example: 16
         type: integer
         enumValues: []
         exampleWasSpecified: false
         nullable: false
         deprecated: false
     cleanUrlParameters:
-      loan_id: 1
+      loan_id: 16
     queryParameters: []
     cleanQueryParameters: []
     bodyParameters: []

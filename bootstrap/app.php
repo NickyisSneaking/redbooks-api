@@ -1,5 +1,6 @@
 <?php
 
+use Symfony\Component\HttpKernel\Exception\AccessDeniedHttpException;
 use Illuminate\Auth\Access\AuthorizationException;
 use Illuminate\Auth\AuthenticationException;
 use Illuminate\Database\Eloquent\ModelNotFoundException;
@@ -47,11 +48,11 @@ return Application::configure(basePath: dirname(__DIR__))
         }
     });
 
-    $exceptions->render(function (AuthorizationException $e, Request $request) {
-        if ($request->is('api/*')) {
-            return response()->json(['message' => 'You are not allowed to do this.'], 403);
-        }
-    });
+    $exceptions->render(function (AccessDeniedHttpException $e, Request $request) {
+    if ($request->is('api/*')) {
+        return response()->json(['message' => 'You are not allowed to do this.'], 403);
+    }
+});
 
     $exceptions->render(function (MethodNotAllowedHttpException $e, Request $request) {
         if ($request->is('api/*')) {
