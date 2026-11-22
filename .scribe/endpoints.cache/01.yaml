@@ -7,7 +7,7 @@ endpoints:
     custom: []
     httpMethods:
       - GET
-    uri: api/users
+    uri: api/v1/users
     metadata:
       custom: []
       groupName: Users
@@ -75,7 +75,7 @@ endpoints:
     custom: []
     httpMethods:
       - POST
-    uri: api/users
+    uri: api/v1/users
     metadata:
       custom: []
       groupName: Users
@@ -158,7 +158,7 @@ endpoints:
     custom: []
     httpMethods:
       - GET
-    uri: 'api/users/{id}'
+    uri: 'api/v1/users/{id}'
     metadata:
       custom: []
       groupName: Users
@@ -215,7 +215,7 @@ endpoints:
     httpMethods:
       - PUT
       - PATCH
-    uri: 'api/users/{id}'
+    uri: 'api/v1/users/{id}'
     metadata:
       custom: []
       groupName: Users
@@ -310,7 +310,7 @@ endpoints:
     custom: []
     httpMethods:
       - DELETE
-    uri: 'api/users/{id}'
+    uri: 'api/v1/users/{id}'
     metadata:
       custom: []
       groupName: Users

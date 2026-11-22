@@ -71,44 +71,44 @@
                     <a href="#endpoints">Endpoints</a>
                 </li>
                                     <ul id="tocify-subheader-endpoints" class="tocify-subheader">
-                                                    <li class="tocify-item level-2" data-unique="endpoints-POSTapi-login">
-                                <a href="#endpoints-POSTapi-login">POST api/login</a>
+                                                    <li class="tocify-item level-2" data-unique="endpoints-POSTapi-v1-login">
+                                <a href="#endpoints-POSTapi-v1-login">POST api/v1/login</a>
                             </li>
-                                                                                <li class="tocify-item level-2" data-unique="endpoints-GETapi-books">
-                                <a href="#endpoints-GETapi-books">List books.</a>
+                                                                                <li class="tocify-item level-2" data-unique="endpoints-GETapi-v1-books">
+                                <a href="#endpoints-GETapi-v1-books">List books.</a>
                             </li>
-                                                                                <li class="tocify-item level-2" data-unique="endpoints-GETapi-books--id-">
-                                <a href="#endpoints-GETapi-books--id-">Display the specified resource.</a>
+                                                                                <li class="tocify-item level-2" data-unique="endpoints-GETapi-v1-books--id-">
+                                <a href="#endpoints-GETapi-v1-books--id-">Display the specified resource.</a>
                             </li>
-                                                                                <li class="tocify-item level-2" data-unique="endpoints-POSTapi-logout">
-                                <a href="#endpoints-POSTapi-logout">POST api/logout</a>
+                                                                                <li class="tocify-item level-2" data-unique="endpoints-POSTapi-v1-logout">
+                                <a href="#endpoints-POSTapi-v1-logout">POST api/v1/logout</a>
                             </li>
-                                                                                <li class="tocify-item level-2" data-unique="endpoints-POSTapi-books">
-                                <a href="#endpoints-POSTapi-books">Store a newly created resource in storage.</a>
+                                                                                <li class="tocify-item level-2" data-unique="endpoints-POSTapi-v1-books">
+                                <a href="#endpoints-POSTapi-v1-books">Store a newly created resource in storage.</a>
                             </li>
-                                                                                <li class="tocify-item level-2" data-unique="endpoints-PUTapi-books--id-">
-                                <a href="#endpoints-PUTapi-books--id-">Update the specified resource in storage.</a>
+                                                                                <li class="tocify-item level-2" data-unique="endpoints-PUTapi-v1-books--id-">
+                                <a href="#endpoints-PUTapi-v1-books--id-">Update the specified resource in storage.</a>
                             </li>
-                                                                                <li class="tocify-item level-2" data-unique="endpoints-DELETEapi-books--id-">
-                                <a href="#endpoints-DELETEapi-books--id-">Remove the specified resource from storage.</a>
+                                                                                <li class="tocify-item level-2" data-unique="endpoints-DELETEapi-v1-books--id-">
+                                <a href="#endpoints-DELETEapi-v1-books--id-">Remove the specified resource from storage.</a>
                             </li>
-                                                                                <li class="tocify-item level-2" data-unique="endpoints-GETapi-users--user_id--loans">
-                                <a href="#endpoints-GETapi-users--user_id--loans">List a user's loans</a>
+                                                                                <li class="tocify-item level-2" data-unique="endpoints-GETapi-v1-users--user_id--loans">
+                                <a href="#endpoints-GETapi-v1-users--user_id--loans">List a user's loans</a>
                             </li>
-                                                                                <li class="tocify-item level-2" data-unique="endpoints-GETapi-books--book_id--loans">
-                                <a href="#endpoints-GETapi-books--book_id--loans">List a book's loan history</a>
+                                                                                <li class="tocify-item level-2" data-unique="endpoints-GETapi-v1-books--book_id--loans">
+                                <a href="#endpoints-GETapi-v1-books--book_id--loans">List a book's loan history</a>
                             </li>
-                                                                                <li class="tocify-item level-2" data-unique="endpoints-GETapi-loans">
-                                <a href="#endpoints-GETapi-loans">GET api/loans</a>
+                                                                                <li class="tocify-item level-2" data-unique="endpoints-GETapi-v1-loans">
+                                <a href="#endpoints-GETapi-v1-loans">GET api/v1/loans</a>
                             </li>
-                                                                                <li class="tocify-item level-2" data-unique="endpoints-POSTapi-books--book_id--borrow">
-                                <a href="#endpoints-POSTapi-books--book_id--borrow">POST api/books/{book_id}/borrow</a>
+                                                                                <li class="tocify-item level-2" data-unique="endpoints-POSTapi-v1-books--book_id--borrow">
+                                <a href="#endpoints-POSTapi-v1-books--book_id--borrow">POST api/v1/books/{book_id}/borrow</a>
                             </li>
-                                                                                <li class="tocify-item level-2" data-unique="endpoints-POSTapi-loans--loan_id--return">
-                                <a href="#endpoints-POSTapi-loans--loan_id--return">POST api/loans/{loan_id}/return</a>
+                                                                                <li class="tocify-item level-2" data-unique="endpoints-POSTapi-v1-loans--loan_id--return">
+                                <a href="#endpoints-POSTapi-v1-loans--loan_id--return">POST api/v1/loans/{loan_id}/return</a>
                             </li>
-                                                                                <li class="tocify-item level-2" data-unique="endpoints-GETapi-user">
-                                <a href="#endpoints-GETapi-user">GET api/user</a>
+                                                                                <li class="tocify-item level-2" data-unique="endpoints-GETapi-v1-user">
+                                <a href="#endpoints-GETapi-v1-user">GET api/v1/user</a>
                             </li>
                                                                         </ul>
                             </ul>
@@ -117,20 +117,20 @@
                     <a href="#users">Users</a>
                 </li>
                                     <ul id="tocify-subheader-users" class="tocify-subheader">
-                                                    <li class="tocify-item level-2" data-unique="users-GETapi-users">
-                                <a href="#users-GETapi-users">List users</a>
+                                                    <li class="tocify-item level-2" data-unique="users-GETapi-v1-users">
+                                <a href="#users-GETapi-v1-users">List users</a>
                             </li>
-                                                                                <li class="tocify-item level-2" data-unique="users-POSTapi-users">
-                                <a href="#users-POSTapi-users">Create a user</a>
+                                                                                <li class="tocify-item level-2" data-unique="users-POSTapi-v1-users">
+                                <a href="#users-POSTapi-v1-users">Create a user</a>
                             </li>
-                                                                                <li class="tocify-item level-2" data-unique="users-GETapi-users--id-">
-                                <a href="#users-GETapi-users--id-">View a user</a>
+                                                                                <li class="tocify-item level-2" data-unique="users-GETapi-v1-users--id-">
+                                <a href="#users-GETapi-v1-users--id-">View a user</a>
                             </li>
-                                                                                <li class="tocify-item level-2" data-unique="users-PUTapi-users--id-">
-                                <a href="#users-PUTapi-users--id-">Update a user</a>
+                                                                                <li class="tocify-item level-2" data-unique="users-PUTapi-v1-users--id-">
+                                <a href="#users-PUTapi-v1-users--id-">Update a user</a>
                             </li>
-                                                                                <li class="tocify-item level-2" data-unique="users-DELETEapi-users--id-">
-                                <a href="#users-DELETEapi-users--id-">Delete a user</a>
+                                                                                <li class="tocify-item level-2" data-unique="users-DELETEapi-v1-users--id-">
+                                <a href="#users-DELETEapi-v1-users--id-">Delete a user</a>
                             </li>
                                                                         </ul>
                             </ul>
@@ -169,20 +169,20 @@ You can switch the language used with the tabs at the top right (or from the nav
 
     
 
-                                <h2 id="endpoints-POSTapi-login">POST api/login</h2>
+                                <h2 id="endpoints-POSTapi-v1-login">POST api/v1/login</h2>
 
 <p>
 </p>
 
 
 
-<span id="example-requests-POSTapi-login">
+<span id="example-requests-POSTapi-v1-login">
 <blockquote>Example request:</blockquote>
 
 
 <div class="bash-example">
     <pre><code class="language-bash">curl --request POST \
-    "http://localhost:8000/api/login" \
+    "http://localhost:8000/api/v1/login" \
     --header "Content-Type: application/json" \
     --header "Accept: application/json" \
     --data "{
@@ -194,7 +194,7 @@ You can switch the language used with the tabs at the top right (or from the nav
 
 <div class="javascript-example">
     <pre><code class="language-javascript">const url = new URL(
-    "http://localhost:8000/api/login"
+    "http://localhost:8000/api/v1/login"
 );
 
 const headers = {
@@ -215,45 +215,45 @@ fetch(url, {
 
 </span>
 
-<span id="example-responses-POSTapi-login">
+<span id="example-responses-POSTapi-v1-login">
 </span>
-<span id="execution-results-POSTapi-login" hidden>
+<span id="execution-results-POSTapi-v1-login" hidden>
     <blockquote>Received response<span
-                id="execution-response-status-POSTapi-login"></span>:
+                id="execution-response-status-POSTapi-v1-login"></span>:
     </blockquote>
-    <pre class="json"><code id="execution-response-content-POSTapi-login"
+    <pre class="json"><code id="execution-response-content-POSTapi-v1-login"
       data-empty-response-text="<Empty response>" style="max-height: 400px;"></code></pre>
 </span>
-<span id="execution-error-POSTapi-login" hidden>
+<span id="execution-error-POSTapi-v1-login" hidden>
     <blockquote>Request failed with error:</blockquote>
-    <pre><code id="execution-error-message-POSTapi-login">
+    <pre><code id="execution-error-message-POSTapi-v1-login">
 
 Tip: Check that you&#039;re properly connected to the network.
 If you&#039;re a maintainer of ths API, verify that your API is running and you&#039;ve enabled CORS.
 You can check the Dev Tools console for debugging information.</code></pre>
 </span>
-<form id="form-POSTapi-login" data-method="POST"
-      data-path="api/login"
+<form id="form-POSTapi-v1-login" data-method="POST"
+      data-path="api/v1/login"
       data-authed="0"
       data-hasfiles="0"
       data-isarraybody="0"
       autocomplete="off"
-      onsubmit="event.preventDefault(); executeTryOut('POSTapi-login', this);">
+      onsubmit="event.preventDefault(); executeTryOut('POSTapi-v1-login', this);">
     <h3>
         Request&nbsp;&nbsp;&nbsp;
                     <button type="button"
                     style="background-color: #8fbcd4; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-tryout-POSTapi-login"
-                    onclick="tryItOut('POSTapi-login');">Try it out ⚡
+                    id="btn-tryout-POSTapi-v1-login"
+                    onclick="tryItOut('POSTapi-v1-login');">Try it out ⚡
             </button>
             <button type="button"
                     style="background-color: #c97a7e; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-canceltryout-POSTapi-login"
-                    onclick="cancelTryOut('POSTapi-login');" hidden>Cancel 🛑
+                    id="btn-canceltryout-POSTapi-v1-login"
+                    onclick="cancelTryOut('POSTapi-v1-login');" hidden>Cancel 🛑
             </button>&nbsp;&nbsp;
             <button type="submit"
                     style="background-color: #6ac174; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-executetryout-POSTapi-login"
+                    id="btn-executetryout-POSTapi-v1-login"
                     data-initial-text="Send Request 💥"
                     data-loading-text="⏱ Sending..."
                     hidden>Send Request 💥
@@ -261,7 +261,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
             </h3>
             <p>
             <small class="badge badge-black">POST</small>
-            <b><code>api/login</code></b>
+            <b><code>api/v1/login</code></b>
         </p>
                 <h4 class="fancy-heading-panel"><b>Headers</b></h4>
                                 <div style="padding-left: 28px; clear: unset;">
@@ -270,7 +270,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Content-Type"                data-endpoint="POSTapi-login"
+                              name="Content-Type"                data-endpoint="POSTapi-v1-login"
                value="application/json"
                data-component="header">
     <br>
@@ -282,7 +282,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Accept"                data-endpoint="POSTapi-login"
+                              name="Accept"                data-endpoint="POSTapi-v1-login"
                value="application/json"
                data-component="header">
     <br>
@@ -295,7 +295,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="email"                data-endpoint="POSTapi-login"
+                              name="email"                data-endpoint="POSTapi-v1-login"
                value="gbailey@example.net"
                data-component="body">
     <br>
@@ -307,7 +307,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="password"                data-endpoint="POSTapi-login"
+                              name="password"                data-endpoint="POSTapi-v1-login"
                value="architecto"
                data-component="body">
     <br>
@@ -315,20 +315,20 @@ You can check the Dev Tools console for debugging information.</code></pre>
         </div>
         </form>
 
-                    <h2 id="endpoints-GETapi-books">List books.</h2>
+                    <h2 id="endpoints-GETapi-v1-books">List books.</h2>
 
 <p>
 </p>
 
 <p>Public. Supports search, sorting and pagination</p>
 
-<span id="example-requests-GETapi-books">
+<span id="example-requests-GETapi-v1-books">
 <blockquote>Example request:</blockquote>
 
 
 <div class="bash-example">
     <pre><code class="language-bash">curl --request GET \
-    --get "http://localhost:8000/api/books?title=clean&amp;author=martin&amp;available=1&amp;sort=-title%2Cauthor&amp;per_page=10" \
+    --get "http://localhost:8000/api/v1/books?title=clean&amp;author=martin&amp;available=1&amp;sort=-title%2Cauthor&amp;per_page=10" \
     --header "Content-Type: application/json" \
     --header "Accept: application/json" \
     --data "{
@@ -339,7 +339,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
 
 <div class="javascript-example">
     <pre><code class="language-javascript">const url = new URL(
-    "http://localhost:8000/api/books"
+    "http://localhost:8000/api/v1/books"
 );
 
 const params = {
@@ -369,7 +369,7 @@ fetch(url, {
 
 </span>
 
-<span id="example-responses-GETapi-books">
+<span id="example-responses-GETapi-v1-books">
             <blockquote>
             <p>Example response (200):</p>
         </blockquote>
@@ -385,8 +385,8 @@ access-control-allow-origin: *
 <code class="language-json" style="max-height: 300px;">{
     &quot;data&quot;: [],
     &quot;links&quot;: {
-        &quot;first&quot;: &quot;http://localhost:8000/api/books?title=clean&amp;author=martin&amp;available=1&amp;sort=-title%2Cauthor&amp;per_page=10&amp;page=1&quot;,
-        &quot;last&quot;: &quot;http://localhost:8000/api/books?title=clean&amp;author=martin&amp;available=1&amp;sort=-title%2Cauthor&amp;per_page=10&amp;page=1&quot;,
+        &quot;first&quot;: &quot;http://localhost:8000/api/v1/books?title=clean&amp;author=martin&amp;available=1&amp;sort=-title%2Cauthor&amp;per_page=10&amp;page=1&quot;,
+        &quot;last&quot;: &quot;http://localhost:8000/api/v1/books?title=clean&amp;author=martin&amp;available=1&amp;sort=-title%2Cauthor&amp;per_page=10&amp;page=1&quot;,
         &quot;prev&quot;: null,
         &quot;next&quot;: null
     },
@@ -402,7 +402,7 @@ access-control-allow-origin: *
                 &quot;active&quot;: false
             },
             {
-                &quot;url&quot;: &quot;http://localhost:8000/api/books?title=clean&amp;author=martin&amp;available=1&amp;sort=-title%2Cauthor&amp;per_page=10&amp;page=1&quot;,
+                &quot;url&quot;: &quot;http://localhost:8000/api/v1/books?title=clean&amp;author=martin&amp;available=1&amp;sort=-title%2Cauthor&amp;per_page=10&amp;page=1&quot;,
                 &quot;label&quot;: &quot;1&quot;,
                 &quot;page&quot;: 1,
                 &quot;active&quot;: true
@@ -414,7 +414,7 @@ access-control-allow-origin: *
                 &quot;active&quot;: false
             }
         ],
-        &quot;path&quot;: &quot;http://localhost:8000/api/books&quot;,
+        &quot;path&quot;: &quot;http://localhost:8000/api/v1/books&quot;,
         &quot;per_page&quot;: 1,
         &quot;to&quot;: null,
         &quot;total&quot;: 0
@@ -422,43 +422,43 @@ access-control-allow-origin: *
 }</code>
  </pre>
     </span>
-<span id="execution-results-GETapi-books" hidden>
+<span id="execution-results-GETapi-v1-books" hidden>
     <blockquote>Received response<span
-                id="execution-response-status-GETapi-books"></span>:
+                id="execution-response-status-GETapi-v1-books"></span>:
     </blockquote>
-    <pre class="json"><code id="execution-response-content-GETapi-books"
+    <pre class="json"><code id="execution-response-content-GETapi-v1-books"
       data-empty-response-text="<Empty response>" style="max-height: 400px;"></code></pre>
 </span>
-<span id="execution-error-GETapi-books" hidden>
+<span id="execution-error-GETapi-v1-books" hidden>
     <blockquote>Request failed with error:</blockquote>
-    <pre><code id="execution-error-message-GETapi-books">
+    <pre><code id="execution-error-message-GETapi-v1-books">
 
 Tip: Check that you&#039;re properly connected to the network.
 If you&#039;re a maintainer of ths API, verify that your API is running and you&#039;ve enabled CORS.
 You can check the Dev Tools console for debugging information.</code></pre>
 </span>
-<form id="form-GETapi-books" data-method="GET"
-      data-path="api/books"
+<form id="form-GETapi-v1-books" data-method="GET"
+      data-path="api/v1/books"
       data-authed="0"
       data-hasfiles="0"
       data-isarraybody="0"
       autocomplete="off"
-      onsubmit="event.preventDefault(); executeTryOut('GETapi-books', this);">
+      onsubmit="event.preventDefault(); executeTryOut('GETapi-v1-books', this);">
     <h3>
         Request&nbsp;&nbsp;&nbsp;
                     <button type="button"
                     style="background-color: #8fbcd4; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-tryout-GETapi-books"
-                    onclick="tryItOut('GETapi-books');">Try it out ⚡
+                    id="btn-tryout-GETapi-v1-books"
+                    onclick="tryItOut('GETapi-v1-books');">Try it out ⚡
             </button>
             <button type="button"
                     style="background-color: #c97a7e; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-canceltryout-GETapi-books"
-                    onclick="cancelTryOut('GETapi-books');" hidden>Cancel 🛑
+                    id="btn-canceltryout-GETapi-v1-books"
+                    onclick="cancelTryOut('GETapi-v1-books');" hidden>Cancel 🛑
             </button>&nbsp;&nbsp;
             <button type="submit"
                     style="background-color: #6ac174; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-executetryout-GETapi-books"
+                    id="btn-executetryout-GETapi-v1-books"
                     data-initial-text="Send Request 💥"
                     data-loading-text="⏱ Sending..."
                     hidden>Send Request 💥
@@ -466,7 +466,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
             </h3>
             <p>
             <small class="badge badge-green">GET</small>
-            <b><code>api/books</code></b>
+            <b><code>api/v1/books</code></b>
         </p>
                 <h4 class="fancy-heading-panel"><b>Headers</b></h4>
                                 <div style="padding-left: 28px; clear: unset;">
@@ -475,7 +475,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Content-Type"                data-endpoint="GETapi-books"
+                              name="Content-Type"                data-endpoint="GETapi-v1-books"
                value="application/json"
                data-component="header">
     <br>
@@ -487,7 +487,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Accept"                data-endpoint="GETapi-books"
+                              name="Accept"                data-endpoint="GETapi-v1-books"
                value="application/json"
                data-component="header">
     <br>
@@ -500,7 +500,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
 <i>optional</i> &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="title"                data-endpoint="GETapi-books"
+                              name="title"                data-endpoint="GETapi-v1-books"
                value="clean"
                data-component="query">
     <br>
@@ -512,7 +512,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
 <i>optional</i> &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="author"                data-endpoint="GETapi-books"
+                              name="author"                data-endpoint="GETapi-v1-books"
                value="martin"
                data-component="query">
     <br>
@@ -523,17 +523,17 @@ You can check the Dev Tools console for debugging information.</code></pre>
 <small>boolean</small>&nbsp;
 <i>optional</i> &nbsp;
  &nbsp;
-                <label data-endpoint="GETapi-books" style="display: none">
+                <label data-endpoint="GETapi-v1-books" style="display: none">
             <input type="radio" name="available"
                    value="1"
-                   data-endpoint="GETapi-books"
+                   data-endpoint="GETapi-v1-books"
                    data-component="query"             >
             <code>true</code>
         </label>
-        <label data-endpoint="GETapi-books" style="display: none">
+        <label data-endpoint="GETapi-v1-books" style="display: none">
             <input type="radio" name="available"
                    value="0"
-                   data-endpoint="GETapi-books"
+                   data-endpoint="GETapi-v1-books"
                    data-component="query"             >
             <code>false</code>
         </label>
@@ -546,7 +546,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
 <i>optional</i> &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="sort"                data-endpoint="GETapi-books"
+                              name="sort"                data-endpoint="GETapi-v1-books"
                value="-title,author"
                data-component="query">
     <br>
@@ -558,7 +558,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
 <i>optional</i> &nbsp;
  &nbsp;
                 <input type="number" style="display: none"
-               step="any"               name="per_page"                data-endpoint="GETapi-books"
+               step="any"               name="per_page"                data-endpoint="GETapi-v1-books"
                value="10"
                data-component="query">
     <br>
@@ -571,7 +571,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
 <i>optional</i> &nbsp;
  &nbsp;
                 <input type="number" style="display: none"
-               step="any"               name="per_page"                data-endpoint="GETapi-books"
+               step="any"               name="per_page"                data-endpoint="GETapi-v1-books"
                value="1"
                data-component="body">
     <br>
@@ -579,27 +579,27 @@ You can check the Dev Tools console for debugging information.</code></pre>
         </div>
         </form>
 
-                    <h2 id="endpoints-GETapi-books--id-">Display the specified resource.</h2>
+                    <h2 id="endpoints-GETapi-v1-books--id-">Display the specified resource.</h2>
 
 <p>
 </p>
 
 
 
-<span id="example-requests-GETapi-books--id-">
+<span id="example-requests-GETapi-v1-books--id-">
 <blockquote>Example request:</blockquote>
 
 
 <div class="bash-example">
     <pre><code class="language-bash">curl --request GET \
-    --get "http://localhost:8000/api/books/1" \
+    --get "http://localhost:8000/api/v1/books/1" \
     --header "Content-Type: application/json" \
     --header "Accept: application/json"</code></pre></div>
 
 
 <div class="javascript-example">
     <pre><code class="language-javascript">const url = new URL(
-    "http://localhost:8000/api/books/1"
+    "http://localhost:8000/api/v1/books/1"
 );
 
 const headers = {
@@ -615,7 +615,7 @@ fetch(url, {
 
 </span>
 
-<span id="example-responses-GETapi-books--id-">
+<span id="example-responses-GETapi-v1-books--id-">
             <blockquote>
             <p>Example response (200):</p>
         </blockquote>
@@ -631,43 +631,43 @@ access-control-allow-origin: *
 <code class="language-json" style="max-height: 300px;"></code>
  </pre>
     </span>
-<span id="execution-results-GETapi-books--id-" hidden>
+<span id="execution-results-GETapi-v1-books--id-" hidden>
     <blockquote>Received response<span
-                id="execution-response-status-GETapi-books--id-"></span>:
+                id="execution-response-status-GETapi-v1-books--id-"></span>:
     </blockquote>
-    <pre class="json"><code id="execution-response-content-GETapi-books--id-"
+    <pre class="json"><code id="execution-response-content-GETapi-v1-books--id-"
       data-empty-response-text="<Empty response>" style="max-height: 400px;"></code></pre>
 </span>
-<span id="execution-error-GETapi-books--id-" hidden>
+<span id="execution-error-GETapi-v1-books--id-" hidden>
     <blockquote>Request failed with error:</blockquote>
-    <pre><code id="execution-error-message-GETapi-books--id-">
+    <pre><code id="execution-error-message-GETapi-v1-books--id-">
 
 Tip: Check that you&#039;re properly connected to the network.
 If you&#039;re a maintainer of ths API, verify that your API is running and you&#039;ve enabled CORS.
 You can check the Dev Tools console for debugging information.</code></pre>
 </span>
-<form id="form-GETapi-books--id-" data-method="GET"
-      data-path="api/books/{id}"
+<form id="form-GETapi-v1-books--id-" data-method="GET"
+      data-path="api/v1/books/{id}"
       data-authed="0"
       data-hasfiles="0"
       data-isarraybody="0"
       autocomplete="off"
-      onsubmit="event.preventDefault(); executeTryOut('GETapi-books--id-', this);">
+      onsubmit="event.preventDefault(); executeTryOut('GETapi-v1-books--id-', this);">
     <h3>
         Request&nbsp;&nbsp;&nbsp;
                     <button type="button"
                     style="background-color: #8fbcd4; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-tryout-GETapi-books--id-"
-                    onclick="tryItOut('GETapi-books--id-');">Try it out ⚡
+                    id="btn-tryout-GETapi-v1-books--id-"
+                    onclick="tryItOut('GETapi-v1-books--id-');">Try it out ⚡
             </button>
             <button type="button"
                     style="background-color: #c97a7e; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-canceltryout-GETapi-books--id-"
-                    onclick="cancelTryOut('GETapi-books--id-');" hidden>Cancel 🛑
+                    id="btn-canceltryout-GETapi-v1-books--id-"
+                    onclick="cancelTryOut('GETapi-v1-books--id-');" hidden>Cancel 🛑
             </button>&nbsp;&nbsp;
             <button type="submit"
                     style="background-color: #6ac174; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-executetryout-GETapi-books--id-"
+                    id="btn-executetryout-GETapi-v1-books--id-"
                     data-initial-text="Send Request 💥"
                     data-loading-text="⏱ Sending..."
                     hidden>Send Request 💥
@@ -675,7 +675,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
             </h3>
             <p>
             <small class="badge badge-green">GET</small>
-            <b><code>api/books/{id}</code></b>
+            <b><code>api/v1/books/{id}</code></b>
         </p>
                 <h4 class="fancy-heading-panel"><b>Headers</b></h4>
                                 <div style="padding-left: 28px; clear: unset;">
@@ -684,7 +684,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Content-Type"                data-endpoint="GETapi-books--id-"
+                              name="Content-Type"                data-endpoint="GETapi-v1-books--id-"
                value="application/json"
                data-component="header">
     <br>
@@ -696,7 +696,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Accept"                data-endpoint="GETapi-books--id-"
+                              name="Accept"                data-endpoint="GETapi-v1-books--id-"
                value="application/json"
                data-component="header">
     <br>
@@ -709,7 +709,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="number" style="display: none"
-               step="any"               name="id"                data-endpoint="GETapi-books--id-"
+               step="any"               name="id"                data-endpoint="GETapi-v1-books--id-"
                value="1"
                data-component="url">
     <br>
@@ -717,27 +717,27 @@ You can check the Dev Tools console for debugging information.</code></pre>
             </div>
                     </form>
 
-                    <h2 id="endpoints-POSTapi-logout">POST api/logout</h2>
+                    <h2 id="endpoints-POSTapi-v1-logout">POST api/v1/logout</h2>
 
 <p>
 </p>
 
 
 
-<span id="example-requests-POSTapi-logout">
+<span id="example-requests-POSTapi-v1-logout">
 <blockquote>Example request:</blockquote>
 
 
 <div class="bash-example">
     <pre><code class="language-bash">curl --request POST \
-    "http://localhost:8000/api/logout" \
+    "http://localhost:8000/api/v1/logout" \
     --header "Content-Type: application/json" \
     --header "Accept: application/json"</code></pre></div>
 
 
 <div class="javascript-example">
     <pre><code class="language-javascript">const url = new URL(
-    "http://localhost:8000/api/logout"
+    "http://localhost:8000/api/v1/logout"
 );
 
 const headers = {
@@ -753,45 +753,45 @@ fetch(url, {
 
 </span>
 
-<span id="example-responses-POSTapi-logout">
+<span id="example-responses-POSTapi-v1-logout">
 </span>
-<span id="execution-results-POSTapi-logout" hidden>
+<span id="execution-results-POSTapi-v1-logout" hidden>
     <blockquote>Received response<span
-                id="execution-response-status-POSTapi-logout"></span>:
+                id="execution-response-status-POSTapi-v1-logout"></span>:
     </blockquote>
-    <pre class="json"><code id="execution-response-content-POSTapi-logout"
+    <pre class="json"><code id="execution-response-content-POSTapi-v1-logout"
       data-empty-response-text="<Empty response>" style="max-height: 400px;"></code></pre>
 </span>
-<span id="execution-error-POSTapi-logout" hidden>
+<span id="execution-error-POSTapi-v1-logout" hidden>
     <blockquote>Request failed with error:</blockquote>
-    <pre><code id="execution-error-message-POSTapi-logout">
+    <pre><code id="execution-error-message-POSTapi-v1-logout">
 
 Tip: Check that you&#039;re properly connected to the network.
 If you&#039;re a maintainer of ths API, verify that your API is running and you&#039;ve enabled CORS.
 You can check the Dev Tools console for debugging information.</code></pre>
 </span>
-<form id="form-POSTapi-logout" data-method="POST"
-      data-path="api/logout"
+<form id="form-POSTapi-v1-logout" data-method="POST"
+      data-path="api/v1/logout"
       data-authed="0"
       data-hasfiles="0"
       data-isarraybody="0"
       autocomplete="off"
-      onsubmit="event.preventDefault(); executeTryOut('POSTapi-logout', this);">
+      onsubmit="event.preventDefault(); executeTryOut('POSTapi-v1-logout', this);">
     <h3>
         Request&nbsp;&nbsp;&nbsp;
                     <button type="button"
                     style="background-color: #8fbcd4; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-tryout-POSTapi-logout"
-                    onclick="tryItOut('POSTapi-logout');">Try it out ⚡
+                    id="btn-tryout-POSTapi-v1-logout"
+                    onclick="tryItOut('POSTapi-v1-logout');">Try it out ⚡
             </button>
             <button type="button"
                     style="background-color: #c97a7e; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-canceltryout-POSTapi-logout"
-                    onclick="cancelTryOut('POSTapi-logout');" hidden>Cancel 🛑
+                    id="btn-canceltryout-POSTapi-v1-logout"
+                    onclick="cancelTryOut('POSTapi-v1-logout');" hidden>Cancel 🛑
             </button>&nbsp;&nbsp;
             <button type="submit"
                     style="background-color: #6ac174; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-executetryout-POSTapi-logout"
+                    id="btn-executetryout-POSTapi-v1-logout"
                     data-initial-text="Send Request 💥"
                     data-loading-text="⏱ Sending..."
                     hidden>Send Request 💥
@@ -799,7 +799,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
             </h3>
             <p>
             <small class="badge badge-black">POST</small>
-            <b><code>api/logout</code></b>
+            <b><code>api/v1/logout</code></b>
         </p>
                 <h4 class="fancy-heading-panel"><b>Headers</b></h4>
                                 <div style="padding-left: 28px; clear: unset;">
@@ -808,7 +808,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Content-Type"                data-endpoint="POSTapi-logout"
+                              name="Content-Type"                data-endpoint="POSTapi-v1-logout"
                value="application/json"
                data-component="header">
     <br>
@@ -820,7 +820,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Accept"                data-endpoint="POSTapi-logout"
+                              name="Accept"                data-endpoint="POSTapi-v1-logout"
                value="application/json"
                data-component="header">
     <br>
@@ -828,20 +828,20 @@ You can check the Dev Tools console for debugging information.</code></pre>
             </div>
                         </form>
 
-                    <h2 id="endpoints-POSTapi-books">Store a newly created resource in storage.</h2>
+                    <h2 id="endpoints-POSTapi-v1-books">Store a newly created resource in storage.</h2>
 
 <p>
 </p>
 
 
 
-<span id="example-requests-POSTapi-books">
+<span id="example-requests-POSTapi-v1-books">
 <blockquote>Example request:</blockquote>
 
 
 <div class="bash-example">
     <pre><code class="language-bash">curl --request POST \
-    "http://localhost:8000/api/books" \
+    "http://localhost:8000/api/v1/books" \
     --header "Content-Type: application/json" \
     --header "Accept: application/json" \
     --data "{
@@ -855,7 +855,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
 
 <div class="javascript-example">
     <pre><code class="language-javascript">const url = new URL(
-    "http://localhost:8000/api/books"
+    "http://localhost:8000/api/v1/books"
 );
 
 const headers = {
@@ -878,45 +878,45 @@ fetch(url, {
 
 </span>
 
-<span id="example-responses-POSTapi-books">
+<span id="example-responses-POSTapi-v1-books">
 </span>
-<span id="execution-results-POSTapi-books" hidden>
+<span id="execution-results-POSTapi-v1-books" hidden>
     <blockquote>Received response<span
-                id="execution-response-status-POSTapi-books"></span>:
+                id="execution-response-status-POSTapi-v1-books"></span>:
     </blockquote>
-    <pre class="json"><code id="execution-response-content-POSTapi-books"
+    <pre class="json"><code id="execution-response-content-POSTapi-v1-books"
       data-empty-response-text="<Empty response>" style="max-height: 400px;"></code></pre>
 </span>
-<span id="execution-error-POSTapi-books" hidden>
+<span id="execution-error-POSTapi-v1-books" hidden>
     <blockquote>Request failed with error:</blockquote>
-    <pre><code id="execution-error-message-POSTapi-books">
+    <pre><code id="execution-error-message-POSTapi-v1-books">
 
 Tip: Check that you&#039;re properly connected to the network.
 If you&#039;re a maintainer of ths API, verify that your API is running and you&#039;ve enabled CORS.
 You can check the Dev Tools console for debugging information.</code></pre>
 </span>
-<form id="form-POSTapi-books" data-method="POST"
-      data-path="api/books"
+<form id="form-POSTapi-v1-books" data-method="POST"
+      data-path="api/v1/books"
       data-authed="0"
       data-hasfiles="0"
       data-isarraybody="0"
       autocomplete="off"
-      onsubmit="event.preventDefault(); executeTryOut('POSTapi-books', this);">
+      onsubmit="event.preventDefault(); executeTryOut('POSTapi-v1-books', this);">
     <h3>
         Request&nbsp;&nbsp;&nbsp;
                     <button type="button"
                     style="background-color: #8fbcd4; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-tryout-POSTapi-books"
-                    onclick="tryItOut('POSTapi-books');">Try it out ⚡
+                    id="btn-tryout-POSTapi-v1-books"
+                    onclick="tryItOut('POSTapi-v1-books');">Try it out ⚡
             </button>
             <button type="button"
                     style="background-color: #c97a7e; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-canceltryout-POSTapi-books"
-                    onclick="cancelTryOut('POSTapi-books');" hidden>Cancel 🛑
+                    id="btn-canceltryout-POSTapi-v1-books"
+                    onclick="cancelTryOut('POSTapi-v1-books');" hidden>Cancel 🛑
             </button>&nbsp;&nbsp;
             <button type="submit"
                     style="background-color: #6ac174; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-executetryout-POSTapi-books"
+                    id="btn-executetryout-POSTapi-v1-books"
                     data-initial-text="Send Request 💥"
                     data-loading-text="⏱ Sending..."
                     hidden>Send Request 💥
@@ -924,7 +924,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
             </h3>
             <p>
             <small class="badge badge-black">POST</small>
-            <b><code>api/books</code></b>
+            <b><code>api/v1/books</code></b>
         </p>
                 <h4 class="fancy-heading-panel"><b>Headers</b></h4>
                                 <div style="padding-left: 28px; clear: unset;">
@@ -933,7 +933,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Content-Type"                data-endpoint="POSTapi-books"
+                              name="Content-Type"                data-endpoint="POSTapi-v1-books"
                value="application/json"
                data-component="header">
     <br>
@@ -945,7 +945,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Accept"                data-endpoint="POSTapi-books"
+                              name="Accept"                data-endpoint="POSTapi-v1-books"
                value="application/json"
                data-component="header">
     <br>
@@ -958,7 +958,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="title"                data-endpoint="POSTapi-books"
+                              name="title"                data-endpoint="POSTapi-v1-books"
                value="b"
                data-component="body">
     <br>
@@ -970,7 +970,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="author"                data-endpoint="POSTapi-books"
+                              name="author"                data-endpoint="POSTapi-v1-books"
                value="n"
                data-component="body">
     <br>
@@ -982,7 +982,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="isbn"                data-endpoint="POSTapi-books"
+                              name="isbn"                data-endpoint="POSTapi-v1-books"
                value="architecto"
                data-component="body">
     <br>
@@ -994,7 +994,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="number" style="display: none"
-               step="any"               name="copies"                data-endpoint="POSTapi-books"
+               step="any"               name="copies"                data-endpoint="POSTapi-v1-books"
                value="39"
                data-component="body">
     <br>
@@ -1002,20 +1002,20 @@ You can check the Dev Tools console for debugging information.</code></pre>
         </div>
         </form>
 
-                    <h2 id="endpoints-PUTapi-books--id-">Update the specified resource in storage.</h2>
+                    <h2 id="endpoints-PUTapi-v1-books--id-">Update the specified resource in storage.</h2>
 
 <p>
 </p>
 
 
 
-<span id="example-requests-PUTapi-books--id-">
+<span id="example-requests-PUTapi-v1-books--id-">
 <blockquote>Example request:</blockquote>
 
 
 <div class="bash-example">
     <pre><code class="language-bash">curl --request PUT \
-    "http://localhost:8000/api/books/1" \
+    "http://localhost:8000/api/v1/books/1" \
     --header "Content-Type: application/json" \
     --header "Accept: application/json" \
     --data "{
@@ -1028,7 +1028,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
 
 <div class="javascript-example">
     <pre><code class="language-javascript">const url = new URL(
-    "http://localhost:8000/api/books/1"
+    "http://localhost:8000/api/v1/books/1"
 );
 
 const headers = {
@@ -1050,45 +1050,45 @@ fetch(url, {
 
 </span>
 
-<span id="example-responses-PUTapi-books--id-">
+<span id="example-responses-PUTapi-v1-books--id-">
 </span>
-<span id="execution-results-PUTapi-books--id-" hidden>
+<span id="execution-results-PUTapi-v1-books--id-" hidden>
     <blockquote>Received response<span
-                id="execution-response-status-PUTapi-books--id-"></span>:
+                id="execution-response-status-PUTapi-v1-books--id-"></span>:
     </blockquote>
-    <pre class="json"><code id="execution-response-content-PUTapi-books--id-"
+    <pre class="json"><code id="execution-response-content-PUTapi-v1-books--id-"
       data-empty-response-text="<Empty response>" style="max-height: 400px;"></code></pre>
 </span>
-<span id="execution-error-PUTapi-books--id-" hidden>
+<span id="execution-error-PUTapi-v1-books--id-" hidden>
     <blockquote>Request failed with error:</blockquote>
-    <pre><code id="execution-error-message-PUTapi-books--id-">
+    <pre><code id="execution-error-message-PUTapi-v1-books--id-">
 
 Tip: Check that you&#039;re properly connected to the network.
 If you&#039;re a maintainer of ths API, verify that your API is running and you&#039;ve enabled CORS.
 You can check the Dev Tools console for debugging information.</code></pre>
 </span>
-<form id="form-PUTapi-books--id-" data-method="PUT"
-      data-path="api/books/{id}"
+<form id="form-PUTapi-v1-books--id-" data-method="PUT"
+      data-path="api/v1/books/{id}"
       data-authed="0"
       data-hasfiles="0"
       data-isarraybody="0"
       autocomplete="off"
-      onsubmit="event.preventDefault(); executeTryOut('PUTapi-books--id-', this);">
+      onsubmit="event.preventDefault(); executeTryOut('PUTapi-v1-books--id-', this);">
     <h3>
         Request&nbsp;&nbsp;&nbsp;
                     <button type="button"
                     style="background-color: #8fbcd4; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-tryout-PUTapi-books--id-"
-                    onclick="tryItOut('PUTapi-books--id-');">Try it out ⚡
+                    id="btn-tryout-PUTapi-v1-books--id-"
+                    onclick="tryItOut('PUTapi-v1-books--id-');">Try it out ⚡
             </button>
             <button type="button"
                     style="background-color: #c97a7e; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-canceltryout-PUTapi-books--id-"
-                    onclick="cancelTryOut('PUTapi-books--id-');" hidden>Cancel 🛑
+                    id="btn-canceltryout-PUTapi-v1-books--id-"
+                    onclick="cancelTryOut('PUTapi-v1-books--id-');" hidden>Cancel 🛑
             </button>&nbsp;&nbsp;
             <button type="submit"
                     style="background-color: #6ac174; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-executetryout-PUTapi-books--id-"
+                    id="btn-executetryout-PUTapi-v1-books--id-"
                     data-initial-text="Send Request 💥"
                     data-loading-text="⏱ Sending..."
                     hidden>Send Request 💥
@@ -1096,11 +1096,11 @@ You can check the Dev Tools console for debugging information.</code></pre>
             </h3>
             <p>
             <small class="badge badge-darkblue">PUT</small>
-            <b><code>api/books/{id}</code></b>
+            <b><code>api/v1/books/{id}</code></b>
         </p>
             <p>
             <small class="badge badge-purple">PATCH</small>
-            <b><code>api/books/{id}</code></b>
+            <b><code>api/v1/books/{id}</code></b>
         </p>
                 <h4 class="fancy-heading-panel"><b>Headers</b></h4>
                                 <div style="padding-left: 28px; clear: unset;">
@@ -1109,7 +1109,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Content-Type"                data-endpoint="PUTapi-books--id-"
+                              name="Content-Type"                data-endpoint="PUTapi-v1-books--id-"
                value="application/json"
                data-component="header">
     <br>
@@ -1121,7 +1121,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Accept"                data-endpoint="PUTapi-books--id-"
+                              name="Accept"                data-endpoint="PUTapi-v1-books--id-"
                value="application/json"
                data-component="header">
     <br>
@@ -1134,7 +1134,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="number" style="display: none"
-               step="any"               name="id"                data-endpoint="PUTapi-books--id-"
+               step="any"               name="id"                data-endpoint="PUTapi-v1-books--id-"
                value="1"
                data-component="url">
     <br>
@@ -1147,7 +1147,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
 <i>optional</i> &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="title"                data-endpoint="PUTapi-books--id-"
+                              name="title"                data-endpoint="PUTapi-v1-books--id-"
                value="b"
                data-component="body">
     <br>
@@ -1159,7 +1159,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
 <i>optional</i> &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="author"                data-endpoint="PUTapi-books--id-"
+                              name="author"                data-endpoint="PUTapi-v1-books--id-"
                value="n"
                data-component="body">
     <br>
@@ -1171,7 +1171,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
 <i>optional</i> &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="isbn"                data-endpoint="PUTapi-books--id-"
+                              name="isbn"                data-endpoint="PUTapi-v1-books--id-"
                value=""
                data-component="body">
     <br>
@@ -1183,7 +1183,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
 <i>optional</i> &nbsp;
  &nbsp;
                 <input type="number" style="display: none"
-               step="any"               name="copies"                data-endpoint="PUTapi-books--id-"
+               step="any"               name="copies"                data-endpoint="PUTapi-v1-books--id-"
                value="84"
                data-component="body">
     <br>
@@ -1191,27 +1191,27 @@ You can check the Dev Tools console for debugging information.</code></pre>
         </div>
         </form>
 
-                    <h2 id="endpoints-DELETEapi-books--id-">Remove the specified resource from storage.</h2>
+                    <h2 id="endpoints-DELETEapi-v1-books--id-">Remove the specified resource from storage.</h2>
 
 <p>
 </p>
 
 
 
-<span id="example-requests-DELETEapi-books--id-">
+<span id="example-requests-DELETEapi-v1-books--id-">
 <blockquote>Example request:</blockquote>
 
 
 <div class="bash-example">
     <pre><code class="language-bash">curl --request DELETE \
-    "http://localhost:8000/api/books/1" \
+    "http://localhost:8000/api/v1/books/1" \
     --header "Content-Type: application/json" \
     --header "Accept: application/json"</code></pre></div>
 
 
 <div class="javascript-example">
     <pre><code class="language-javascript">const url = new URL(
-    "http://localhost:8000/api/books/1"
+    "http://localhost:8000/api/v1/books/1"
 );
 
 const headers = {
@@ -1227,45 +1227,45 @@ fetch(url, {
 
 </span>
 
-<span id="example-responses-DELETEapi-books--id-">
+<span id="example-responses-DELETEapi-v1-books--id-">
 </span>
-<span id="execution-results-DELETEapi-books--id-" hidden>
+<span id="execution-results-DELETEapi-v1-books--id-" hidden>
     <blockquote>Received response<span
-                id="execution-response-status-DELETEapi-books--id-"></span>:
+                id="execution-response-status-DELETEapi-v1-books--id-"></span>:
     </blockquote>
-    <pre class="json"><code id="execution-response-content-DELETEapi-books--id-"
+    <pre class="json"><code id="execution-response-content-DELETEapi-v1-books--id-"
       data-empty-response-text="<Empty response>" style="max-height: 400px;"></code></pre>
 </span>
-<span id="execution-error-DELETEapi-books--id-" hidden>
+<span id="execution-error-DELETEapi-v1-books--id-" hidden>
     <blockquote>Request failed with error:</blockquote>
-    <pre><code id="execution-error-message-DELETEapi-books--id-">
+    <pre><code id="execution-error-message-DELETEapi-v1-books--id-">
 
 Tip: Check that you&#039;re properly connected to the network.
 If you&#039;re a maintainer of ths API, verify that your API is running and you&#039;ve enabled CORS.
 You can check the Dev Tools console for debugging information.</code></pre>
 </span>
-<form id="form-DELETEapi-books--id-" data-method="DELETE"
-      data-path="api/books/{id}"
+<form id="form-DELETEapi-v1-books--id-" data-method="DELETE"
+      data-path="api/v1/books/{id}"
       data-authed="0"
       data-hasfiles="0"
       data-isarraybody="0"
       autocomplete="off"
-      onsubmit="event.preventDefault(); executeTryOut('DELETEapi-books--id-', this);">
+      onsubmit="event.preventDefault(); executeTryOut('DELETEapi-v1-books--id-', this);">
     <h3>
         Request&nbsp;&nbsp;&nbsp;
                     <button type="button"
                     style="background-color: #8fbcd4; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-tryout-DELETEapi-books--id-"
-                    onclick="tryItOut('DELETEapi-books--id-');">Try it out ⚡
+                    id="btn-tryout-DELETEapi-v1-books--id-"
+                    onclick="tryItOut('DELETEapi-v1-books--id-');">Try it out ⚡
             </button>
             <button type="button"
                     style="background-color: #c97a7e; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-canceltryout-DELETEapi-books--id-"
-                    onclick="cancelTryOut('DELETEapi-books--id-');" hidden>Cancel 🛑
+                    id="btn-canceltryout-DELETEapi-v1-books--id-"
+                    onclick="cancelTryOut('DELETEapi-v1-books--id-');" hidden>Cancel 🛑
             </button>&nbsp;&nbsp;
             <button type="submit"
                     style="background-color: #6ac174; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-executetryout-DELETEapi-books--id-"
+                    id="btn-executetryout-DELETEapi-v1-books--id-"
                     data-initial-text="Send Request 💥"
                     data-loading-text="⏱ Sending..."
                     hidden>Send Request 💥
@@ -1273,7 +1273,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
             </h3>
             <p>
             <small class="badge badge-red">DELETE</small>
-            <b><code>api/books/{id}</code></b>
+            <b><code>api/v1/books/{id}</code></b>
         </p>
                 <h4 class="fancy-heading-panel"><b>Headers</b></h4>
                                 <div style="padding-left: 28px; clear: unset;">
@@ -1282,7 +1282,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Content-Type"                data-endpoint="DELETEapi-books--id-"
+                              name="Content-Type"                data-endpoint="DELETEapi-v1-books--id-"
                value="application/json"
                data-component="header">
     <br>
@@ -1294,7 +1294,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Accept"                data-endpoint="DELETEapi-books--id-"
+                              name="Accept"                data-endpoint="DELETEapi-v1-books--id-"
                value="application/json"
                data-component="header">
     <br>
@@ -1307,7 +1307,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="number" style="display: none"
-               step="any"               name="id"                data-endpoint="DELETEapi-books--id-"
+               step="any"               name="id"                data-endpoint="DELETEapi-v1-books--id-"
                value="1"
                data-component="url">
     <br>
@@ -1315,7 +1315,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
             </div>
                     </form>
 
-                    <h2 id="endpoints-GETapi-users--user_id--loans">List a user&#039;s loans</h2>
+                    <h2 id="endpoints-GETapi-v1-users--user_id--loans">List a user&#039;s loans</h2>
 
 <p>
 <small class="badge badge-darkred">requires authentication</small>
@@ -1323,13 +1323,13 @@ You can check the Dev Tools console for debugging information.</code></pre>
 
 <p>Users see only their own loans. Librarians can see anyone's.</p>
 
-<span id="example-requests-GETapi-users--user_id--loans">
+<span id="example-requests-GETapi-v1-users--user_id--loans">
 <blockquote>Example request:</blockquote>
 
 
 <div class="bash-example">
     <pre><code class="language-bash">curl --request GET \
-    --get "http://localhost:8000/api/users/1/loans?status=active" \
+    --get "http://localhost:8000/api/v1/users/1/loans?status=active" \
     --header "Authorization: Bearer {YOUR_TOKEN}" \
     --header "Content-Type: application/json" \
     --header "Accept: application/json"</code></pre></div>
@@ -1337,7 +1337,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
 
 <div class="javascript-example">
     <pre><code class="language-javascript">const url = new URL(
-    "http://localhost:8000/api/users/1/loans"
+    "http://localhost:8000/api/v1/users/1/loans"
 );
 
 const params = {
@@ -1360,7 +1360,7 @@ fetch(url, {
 
 </span>
 
-<span id="example-responses-GETapi-users--user_id--loans">
+<span id="example-responses-GETapi-v1-users--user_id--loans">
             <blockquote>
             <p>Example response (401):</p>
         </blockquote>
@@ -1378,43 +1378,43 @@ access-control-allow-origin: *
 }</code>
  </pre>
     </span>
-<span id="execution-results-GETapi-users--user_id--loans" hidden>
+<span id="execution-results-GETapi-v1-users--user_id--loans" hidden>
     <blockquote>Received response<span
-                id="execution-response-status-GETapi-users--user_id--loans"></span>:
+                id="execution-response-status-GETapi-v1-users--user_id--loans"></span>:
     </blockquote>
-    <pre class="json"><code id="execution-response-content-GETapi-users--user_id--loans"
+    <pre class="json"><code id="execution-response-content-GETapi-v1-users--user_id--loans"
       data-empty-response-text="<Empty response>" style="max-height: 400px;"></code></pre>
 </span>
-<span id="execution-error-GETapi-users--user_id--loans" hidden>
+<span id="execution-error-GETapi-v1-users--user_id--loans" hidden>
     <blockquote>Request failed with error:</blockquote>
-    <pre><code id="execution-error-message-GETapi-users--user_id--loans">
+    <pre><code id="execution-error-message-GETapi-v1-users--user_id--loans">
 
 Tip: Check that you&#039;re properly connected to the network.
 If you&#039;re a maintainer of ths API, verify that your API is running and you&#039;ve enabled CORS.
 You can check the Dev Tools console for debugging information.</code></pre>
 </span>
-<form id="form-GETapi-users--user_id--loans" data-method="GET"
-      data-path="api/users/{user_id}/loans"
+<form id="form-GETapi-v1-users--user_id--loans" data-method="GET"
+      data-path="api/v1/users/{user_id}/loans"
       data-authed="1"
       data-hasfiles="0"
       data-isarraybody="0"
       autocomplete="off"
-      onsubmit="event.preventDefault(); executeTryOut('GETapi-users--user_id--loans', this);">
+      onsubmit="event.preventDefault(); executeTryOut('GETapi-v1-users--user_id--loans', this);">
     <h3>
         Request&nbsp;&nbsp;&nbsp;
                     <button type="button"
                     style="background-color: #8fbcd4; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-tryout-GETapi-users--user_id--loans"
-                    onclick="tryItOut('GETapi-users--user_id--loans');">Try it out ⚡
+                    id="btn-tryout-GETapi-v1-users--user_id--loans"
+                    onclick="tryItOut('GETapi-v1-users--user_id--loans');">Try it out ⚡
             </button>
             <button type="button"
                     style="background-color: #c97a7e; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-canceltryout-GETapi-users--user_id--loans"
-                    onclick="cancelTryOut('GETapi-users--user_id--loans');" hidden>Cancel 🛑
+                    id="btn-canceltryout-GETapi-v1-users--user_id--loans"
+                    onclick="cancelTryOut('GETapi-v1-users--user_id--loans');" hidden>Cancel 🛑
             </button>&nbsp;&nbsp;
             <button type="submit"
                     style="background-color: #6ac174; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-executetryout-GETapi-users--user_id--loans"
+                    id="btn-executetryout-GETapi-v1-users--user_id--loans"
                     data-initial-text="Send Request 💥"
                     data-loading-text="⏱ Sending..."
                     hidden>Send Request 💥
@@ -1422,7 +1422,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
             </h3>
             <p>
             <small class="badge badge-green">GET</small>
-            <b><code>api/users/{user_id}/loans</code></b>
+            <b><code>api/v1/users/{user_id}/loans</code></b>
         </p>
                 <h4 class="fancy-heading-panel"><b>Headers</b></h4>
                                 <div style="padding-left: 28px; clear: unset;">
@@ -1431,7 +1431,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Authorization" class="auth-value"               data-endpoint="GETapi-users--user_id--loans"
+                              name="Authorization" class="auth-value"               data-endpoint="GETapi-v1-users--user_id--loans"
                value="Bearer {YOUR_TOKEN}"
                data-component="header">
     <br>
@@ -1443,7 +1443,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Content-Type"                data-endpoint="GETapi-users--user_id--loans"
+                              name="Content-Type"                data-endpoint="GETapi-v1-users--user_id--loans"
                value="application/json"
                data-component="header">
     <br>
@@ -1455,7 +1455,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Accept"                data-endpoint="GETapi-users--user_id--loans"
+                              name="Accept"                data-endpoint="GETapi-v1-users--user_id--loans"
                value="application/json"
                data-component="header">
     <br>
@@ -1468,7 +1468,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="number" style="display: none"
-               step="any"               name="user_id"                data-endpoint="GETapi-users--user_id--loans"
+               step="any"               name="user_id"                data-endpoint="GETapi-v1-users--user_id--loans"
                value="1"
                data-component="url">
     <br>
@@ -1481,7 +1481,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
 <i>optional</i> &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="status"                data-endpoint="GETapi-users--user_id--loans"
+                              name="status"                data-endpoint="GETapi-v1-users--user_id--loans"
                value="active"
                data-component="query">
     <br>
@@ -1489,7 +1489,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
             </div>
                 </form>
 
-                    <h2 id="endpoints-GETapi-books--book_id--loans">List a book&#039;s loan history</h2>
+                    <h2 id="endpoints-GETapi-v1-books--book_id--loans">List a book&#039;s loan history</h2>
 
 <p>
 <small class="badge badge-darkred">requires authentication</small>
@@ -1497,13 +1497,13 @@ You can check the Dev Tools console for debugging information.</code></pre>
 
 <p>Librarian only.</p>
 
-<span id="example-requests-GETapi-books--book_id--loans">
+<span id="example-requests-GETapi-v1-books--book_id--loans">
 <blockquote>Example request:</blockquote>
 
 
 <div class="bash-example">
     <pre><code class="language-bash">curl --request GET \
-    --get "http://localhost:8000/api/books/1/loans" \
+    --get "http://localhost:8000/api/v1/books/1/loans" \
     --header "Authorization: Bearer {YOUR_TOKEN}" \
     --header "Content-Type: application/json" \
     --header "Accept: application/json"</code></pre></div>
@@ -1511,7 +1511,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
 
 <div class="javascript-example">
     <pre><code class="language-javascript">const url = new URL(
-    "http://localhost:8000/api/books/1/loans"
+    "http://localhost:8000/api/v1/books/1/loans"
 );
 
 const headers = {
@@ -1528,7 +1528,7 @@ fetch(url, {
 
 </span>
 
-<span id="example-responses-GETapi-books--book_id--loans">
+<span id="example-responses-GETapi-v1-books--book_id--loans">
             <blockquote>
             <p>Example response (401):</p>
         </blockquote>
@@ -1546,43 +1546,43 @@ access-control-allow-origin: *
 }</code>
  </pre>
     </span>
-<span id="execution-results-GETapi-books--book_id--loans" hidden>
+<span id="execution-results-GETapi-v1-books--book_id--loans" hidden>
     <blockquote>Received response<span
-                id="execution-response-status-GETapi-books--book_id--loans"></span>:
+                id="execution-response-status-GETapi-v1-books--book_id--loans"></span>:
     </blockquote>
-    <pre class="json"><code id="execution-response-content-GETapi-books--book_id--loans"
+    <pre class="json"><code id="execution-response-content-GETapi-v1-books--book_id--loans"
       data-empty-response-text="<Empty response>" style="max-height: 400px;"></code></pre>
 </span>
-<span id="execution-error-GETapi-books--book_id--loans" hidden>
+<span id="execution-error-GETapi-v1-books--book_id--loans" hidden>
     <blockquote>Request failed with error:</blockquote>
-    <pre><code id="execution-error-message-GETapi-books--book_id--loans">
+    <pre><code id="execution-error-message-GETapi-v1-books--book_id--loans">
 
 Tip: Check that you&#039;re properly connected to the network.
 If you&#039;re a maintainer of ths API, verify that your API is running and you&#039;ve enabled CORS.
 You can check the Dev Tools console for debugging information.</code></pre>
 </span>
-<form id="form-GETapi-books--book_id--loans" data-method="GET"
-      data-path="api/books/{book_id}/loans"
+<form id="form-GETapi-v1-books--book_id--loans" data-method="GET"
+      data-path="api/v1/books/{book_id}/loans"
       data-authed="1"
       data-hasfiles="0"
       data-isarraybody="0"
       autocomplete="off"
-      onsubmit="event.preventDefault(); executeTryOut('GETapi-books--book_id--loans', this);">
+      onsubmit="event.preventDefault(); executeTryOut('GETapi-v1-books--book_id--loans', this);">
     <h3>
         Request&nbsp;&nbsp;&nbsp;
                     <button type="button"
                     style="background-color: #8fbcd4; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-tryout-GETapi-books--book_id--loans"
-                    onclick="tryItOut('GETapi-books--book_id--loans');">Try it out ⚡
+                    id="btn-tryout-GETapi-v1-books--book_id--loans"
+                    onclick="tryItOut('GETapi-v1-books--book_id--loans');">Try it out ⚡
             </button>
             <button type="button"
                     style="background-color: #c97a7e; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-canceltryout-GETapi-books--book_id--loans"
-                    onclick="cancelTryOut('GETapi-books--book_id--loans');" hidden>Cancel 🛑
+                    id="btn-canceltryout-GETapi-v1-books--book_id--loans"
+                    onclick="cancelTryOut('GETapi-v1-books--book_id--loans');" hidden>Cancel 🛑
             </button>&nbsp;&nbsp;
             <button type="submit"
                     style="background-color: #6ac174; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-executetryout-GETapi-books--book_id--loans"
+                    id="btn-executetryout-GETapi-v1-books--book_id--loans"
                     data-initial-text="Send Request 💥"
                     data-loading-text="⏱ Sending..."
                     hidden>Send Request 💥
@@ -1590,7 +1590,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
             </h3>
             <p>
             <small class="badge badge-green">GET</small>
-            <b><code>api/books/{book_id}/loans</code></b>
+            <b><code>api/v1/books/{book_id}/loans</code></b>
         </p>
                 <h4 class="fancy-heading-panel"><b>Headers</b></h4>
                                 <div style="padding-left: 28px; clear: unset;">
@@ -1599,7 +1599,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Authorization" class="auth-value"               data-endpoint="GETapi-books--book_id--loans"
+                              name="Authorization" class="auth-value"               data-endpoint="GETapi-v1-books--book_id--loans"
                value="Bearer {YOUR_TOKEN}"
                data-component="header">
     <br>
@@ -1611,7 +1611,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Content-Type"                data-endpoint="GETapi-books--book_id--loans"
+                              name="Content-Type"                data-endpoint="GETapi-v1-books--book_id--loans"
                value="application/json"
                data-component="header">
     <br>
@@ -1623,7 +1623,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Accept"                data-endpoint="GETapi-books--book_id--loans"
+                              name="Accept"                data-endpoint="GETapi-v1-books--book_id--loans"
                value="application/json"
                data-component="header">
     <br>
@@ -1636,7 +1636,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="number" style="display: none"
-               step="any"               name="book_id"                data-endpoint="GETapi-books--book_id--loans"
+               step="any"               name="book_id"                data-endpoint="GETapi-v1-books--book_id--loans"
                value="1"
                data-component="url">
     <br>
@@ -1644,27 +1644,27 @@ You can check the Dev Tools console for debugging information.</code></pre>
             </div>
                     </form>
 
-                    <h2 id="endpoints-GETapi-loans">GET api/loans</h2>
+                    <h2 id="endpoints-GETapi-v1-loans">GET api/v1/loans</h2>
 
 <p>
 </p>
 
 
 
-<span id="example-requests-GETapi-loans">
+<span id="example-requests-GETapi-v1-loans">
 <blockquote>Example request:</blockquote>
 
 
 <div class="bash-example">
     <pre><code class="language-bash">curl --request GET \
-    --get "http://localhost:8000/api/loans" \
+    --get "http://localhost:8000/api/v1/loans" \
     --header "Content-Type: application/json" \
     --header "Accept: application/json"</code></pre></div>
 
 
 <div class="javascript-example">
     <pre><code class="language-javascript">const url = new URL(
-    "http://localhost:8000/api/loans"
+    "http://localhost:8000/api/v1/loans"
 );
 
 const headers = {
@@ -1680,7 +1680,7 @@ fetch(url, {
 
 </span>
 
-<span id="example-responses-GETapi-loans">
+<span id="example-responses-GETapi-v1-loans">
             <blockquote>
             <p>Example response (401):</p>
         </blockquote>
@@ -1698,43 +1698,43 @@ access-control-allow-origin: *
 }</code>
  </pre>
     </span>
-<span id="execution-results-GETapi-loans" hidden>
+<span id="execution-results-GETapi-v1-loans" hidden>
     <blockquote>Received response<span
-                id="execution-response-status-GETapi-loans"></span>:
+                id="execution-response-status-GETapi-v1-loans"></span>:
     </blockquote>
-    <pre class="json"><code id="execution-response-content-GETapi-loans"
+    <pre class="json"><code id="execution-response-content-GETapi-v1-loans"
       data-empty-response-text="<Empty response>" style="max-height: 400px;"></code></pre>
 </span>
-<span id="execution-error-GETapi-loans" hidden>
+<span id="execution-error-GETapi-v1-loans" hidden>
     <blockquote>Request failed with error:</blockquote>
-    <pre><code id="execution-error-message-GETapi-loans">
+    <pre><code id="execution-error-message-GETapi-v1-loans">
 
 Tip: Check that you&#039;re properly connected to the network.
 If you&#039;re a maintainer of ths API, verify that your API is running and you&#039;ve enabled CORS.
 You can check the Dev Tools console for debugging information.</code></pre>
 </span>
-<form id="form-GETapi-loans" data-method="GET"
-      data-path="api/loans"
+<form id="form-GETapi-v1-loans" data-method="GET"
+      data-path="api/v1/loans"
       data-authed="0"
       data-hasfiles="0"
       data-isarraybody="0"
       autocomplete="off"
-      onsubmit="event.preventDefault(); executeTryOut('GETapi-loans', this);">
+      onsubmit="event.preventDefault(); executeTryOut('GETapi-v1-loans', this);">
     <h3>
         Request&nbsp;&nbsp;&nbsp;
                     <button type="button"
                     style="background-color: #8fbcd4; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-tryout-GETapi-loans"
-                    onclick="tryItOut('GETapi-loans');">Try it out ⚡
+                    id="btn-tryout-GETapi-v1-loans"
+                    onclick="tryItOut('GETapi-v1-loans');">Try it out ⚡
             </button>
             <button type="button"
                     style="background-color: #c97a7e; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-canceltryout-GETapi-loans"
-                    onclick="cancelTryOut('GETapi-loans');" hidden>Cancel 🛑
+                    id="btn-canceltryout-GETapi-v1-loans"
+                    onclick="cancelTryOut('GETapi-v1-loans');" hidden>Cancel 🛑
             </button>&nbsp;&nbsp;
             <button type="submit"
                     style="background-color: #6ac174; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-executetryout-GETapi-loans"
+                    id="btn-executetryout-GETapi-v1-loans"
                     data-initial-text="Send Request 💥"
                     data-loading-text="⏱ Sending..."
                     hidden>Send Request 💥
@@ -1742,7 +1742,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
             </h3>
             <p>
             <small class="badge badge-green">GET</small>
-            <b><code>api/loans</code></b>
+            <b><code>api/v1/loans</code></b>
         </p>
                 <h4 class="fancy-heading-panel"><b>Headers</b></h4>
                                 <div style="padding-left: 28px; clear: unset;">
@@ -1751,7 +1751,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Content-Type"                data-endpoint="GETapi-loans"
+                              name="Content-Type"                data-endpoint="GETapi-v1-loans"
                value="application/json"
                data-component="header">
     <br>
@@ -1763,7 +1763,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Accept"                data-endpoint="GETapi-loans"
+                              name="Accept"                data-endpoint="GETapi-v1-loans"
                value="application/json"
                data-component="header">
     <br>
@@ -1771,27 +1771,27 @@ You can check the Dev Tools console for debugging information.</code></pre>
             </div>
                         </form>
 
-                    <h2 id="endpoints-POSTapi-books--book_id--borrow">POST api/books/{book_id}/borrow</h2>
+                    <h2 id="endpoints-POSTapi-v1-books--book_id--borrow">POST api/v1/books/{book_id}/borrow</h2>
 
 <p>
 </p>
 
 
 
-<span id="example-requests-POSTapi-books--book_id--borrow">
+<span id="example-requests-POSTapi-v1-books--book_id--borrow">
 <blockquote>Example request:</blockquote>
 
 
 <div class="bash-example">
     <pre><code class="language-bash">curl --request POST \
-    "http://localhost:8000/api/books/1/borrow" \
+    "http://localhost:8000/api/v1/books/1/borrow" \
     --header "Content-Type: application/json" \
     --header "Accept: application/json"</code></pre></div>
 
 
 <div class="javascript-example">
     <pre><code class="language-javascript">const url = new URL(
-    "http://localhost:8000/api/books/1/borrow"
+    "http://localhost:8000/api/v1/books/1/borrow"
 );
 
 const headers = {
@@ -1807,45 +1807,45 @@ fetch(url, {
 
 </span>
 
-<span id="example-responses-POSTapi-books--book_id--borrow">
+<span id="example-responses-POSTapi-v1-books--book_id--borrow">
 </span>
-<span id="execution-results-POSTapi-books--book_id--borrow" hidden>
+<span id="execution-results-POSTapi-v1-books--book_id--borrow" hidden>
     <blockquote>Received response<span
-                id="execution-response-status-POSTapi-books--book_id--borrow"></span>:
+                id="execution-response-status-POSTapi-v1-books--book_id--borrow"></span>:
     </blockquote>
-    <pre class="json"><code id="execution-response-content-POSTapi-books--book_id--borrow"
+    <pre class="json"><code id="execution-response-content-POSTapi-v1-books--book_id--borrow"
       data-empty-response-text="<Empty response>" style="max-height: 400px;"></code></pre>
 </span>
-<span id="execution-error-POSTapi-books--book_id--borrow" hidden>
+<span id="execution-error-POSTapi-v1-books--book_id--borrow" hidden>
     <blockquote>Request failed with error:</blockquote>
-    <pre><code id="execution-error-message-POSTapi-books--book_id--borrow">
+    <pre><code id="execution-error-message-POSTapi-v1-books--book_id--borrow">
 
 Tip: Check that you&#039;re properly connected to the network.
 If you&#039;re a maintainer of ths API, verify that your API is running and you&#039;ve enabled CORS.
 You can check the Dev Tools console for debugging information.</code></pre>
 </span>
-<form id="form-POSTapi-books--book_id--borrow" data-method="POST"
-      data-path="api/books/{book_id}/borrow"
+<form id="form-POSTapi-v1-books--book_id--borrow" data-method="POST"
+      data-path="api/v1/books/{book_id}/borrow"
       data-authed="0"
       data-hasfiles="0"
       data-isarraybody="0"
       autocomplete="off"
-      onsubmit="event.preventDefault(); executeTryOut('POSTapi-books--book_id--borrow', this);">
+      onsubmit="event.preventDefault(); executeTryOut('POSTapi-v1-books--book_id--borrow', this);">
     <h3>
         Request&nbsp;&nbsp;&nbsp;
                     <button type="button"
                     style="background-color: #8fbcd4; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-tryout-POSTapi-books--book_id--borrow"
-                    onclick="tryItOut('POSTapi-books--book_id--borrow');">Try it out ⚡
+                    id="btn-tryout-POSTapi-v1-books--book_id--borrow"
+                    onclick="tryItOut('POSTapi-v1-books--book_id--borrow');">Try it out ⚡
             </button>
             <button type="button"
                     style="background-color: #c97a7e; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-canceltryout-POSTapi-books--book_id--borrow"
-                    onclick="cancelTryOut('POSTapi-books--book_id--borrow');" hidden>Cancel 🛑
+                    id="btn-canceltryout-POSTapi-v1-books--book_id--borrow"
+                    onclick="cancelTryOut('POSTapi-v1-books--book_id--borrow');" hidden>Cancel 🛑
             </button>&nbsp;&nbsp;
             <button type="submit"
                     style="background-color: #6ac174; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-executetryout-POSTapi-books--book_id--borrow"
+                    id="btn-executetryout-POSTapi-v1-books--book_id--borrow"
                     data-initial-text="Send Request 💥"
                     data-loading-text="⏱ Sending..."
                     hidden>Send Request 💥
@@ -1853,7 +1853,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
             </h3>
             <p>
             <small class="badge badge-black">POST</small>
-            <b><code>api/books/{book_id}/borrow</code></b>
+            <b><code>api/v1/books/{book_id}/borrow</code></b>
         </p>
                 <h4 class="fancy-heading-panel"><b>Headers</b></h4>
                                 <div style="padding-left: 28px; clear: unset;">
@@ -1862,7 +1862,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Content-Type"                data-endpoint="POSTapi-books--book_id--borrow"
+                              name="Content-Type"                data-endpoint="POSTapi-v1-books--book_id--borrow"
                value="application/json"
                data-component="header">
     <br>
@@ -1874,7 +1874,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Accept"                data-endpoint="POSTapi-books--book_id--borrow"
+                              name="Accept"                data-endpoint="POSTapi-v1-books--book_id--borrow"
                value="application/json"
                data-component="header">
     <br>
@@ -1887,7 +1887,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="number" style="display: none"
-               step="any"               name="book_id"                data-endpoint="POSTapi-books--book_id--borrow"
+               step="any"               name="book_id"                data-endpoint="POSTapi-v1-books--book_id--borrow"
                value="1"
                data-component="url">
     <br>
@@ -1895,27 +1895,27 @@ You can check the Dev Tools console for debugging information.</code></pre>
             </div>
                     </form>
 
-                    <h2 id="endpoints-POSTapi-loans--loan_id--return">POST api/loans/{loan_id}/return</h2>
+                    <h2 id="endpoints-POSTapi-v1-loans--loan_id--return">POST api/v1/loans/{loan_id}/return</h2>
 
 <p>
 </p>
 
 
 
-<span id="example-requests-POSTapi-loans--loan_id--return">
+<span id="example-requests-POSTapi-v1-loans--loan_id--return">
 <blockquote>Example request:</blockquote>
 
 
 <div class="bash-example">
     <pre><code class="language-bash">curl --request POST \
-    "http://localhost:8000/api/loans/16/return" \
+    "http://localhost:8000/api/v1/loans/16/return" \
     --header "Content-Type: application/json" \
     --header "Accept: application/json"</code></pre></div>
 
 
 <div class="javascript-example">
     <pre><code class="language-javascript">const url = new URL(
-    "http://localhost:8000/api/loans/16/return"
+    "http://localhost:8000/api/v1/loans/16/return"
 );
 
 const headers = {
@@ -1931,45 +1931,45 @@ fetch(url, {
 
 </span>
 
-<span id="example-responses-POSTapi-loans--loan_id--return">
+<span id="example-responses-POSTapi-v1-loans--loan_id--return">
 </span>
-<span id="execution-results-POSTapi-loans--loan_id--return" hidden>
+<span id="execution-results-POSTapi-v1-loans--loan_id--return" hidden>
     <blockquote>Received response<span
-                id="execution-response-status-POSTapi-loans--loan_id--return"></span>:
+                id="execution-response-status-POSTapi-v1-loans--loan_id--return"></span>:
     </blockquote>
-    <pre class="json"><code id="execution-response-content-POSTapi-loans--loan_id--return"
+    <pre class="json"><code id="execution-response-content-POSTapi-v1-loans--loan_id--return"
       data-empty-response-text="<Empty response>" style="max-height: 400px;"></code></pre>
 </span>
-<span id="execution-error-POSTapi-loans--loan_id--return" hidden>
+<span id="execution-error-POSTapi-v1-loans--loan_id--return" hidden>
     <blockquote>Request failed with error:</blockquote>
-    <pre><code id="execution-error-message-POSTapi-loans--loan_id--return">
+    <pre><code id="execution-error-message-POSTapi-v1-loans--loan_id--return">
 
 Tip: Check that you&#039;re properly connected to the network.
 If you&#039;re a maintainer of ths API, verify that your API is running and you&#039;ve enabled CORS.
 You can check the Dev Tools console for debugging information.</code></pre>
 </span>
-<form id="form-POSTapi-loans--loan_id--return" data-method="POST"
-      data-path="api/loans/{loan_id}/return"
+<form id="form-POSTapi-v1-loans--loan_id--return" data-method="POST"
+      data-path="api/v1/loans/{loan_id}/return"
       data-authed="0"
       data-hasfiles="0"
       data-isarraybody="0"
       autocomplete="off"
-      onsubmit="event.preventDefault(); executeTryOut('POSTapi-loans--loan_id--return', this);">
+      onsubmit="event.preventDefault(); executeTryOut('POSTapi-v1-loans--loan_id--return', this);">
     <h3>
         Request&nbsp;&nbsp;&nbsp;
                     <button type="button"
                     style="background-color: #8fbcd4; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-tryout-POSTapi-loans--loan_id--return"
-                    onclick="tryItOut('POSTapi-loans--loan_id--return');">Try it out ⚡
+                    id="btn-tryout-POSTapi-v1-loans--loan_id--return"
+                    onclick="tryItOut('POSTapi-v1-loans--loan_id--return');">Try it out ⚡
             </button>
             <button type="button"
                     style="background-color: #c97a7e; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-canceltryout-POSTapi-loans--loan_id--return"
-                    onclick="cancelTryOut('POSTapi-loans--loan_id--return');" hidden>Cancel 🛑
+                    id="btn-canceltryout-POSTapi-v1-loans--loan_id--return"
+                    onclick="cancelTryOut('POSTapi-v1-loans--loan_id--return');" hidden>Cancel 🛑
             </button>&nbsp;&nbsp;
             <button type="submit"
                     style="background-color: #6ac174; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-executetryout-POSTapi-loans--loan_id--return"
+                    id="btn-executetryout-POSTapi-v1-loans--loan_id--return"
                     data-initial-text="Send Request 💥"
                     data-loading-text="⏱ Sending..."
                     hidden>Send Request 💥
@@ -1977,7 +1977,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
             </h3>
             <p>
             <small class="badge badge-black">POST</small>
-            <b><code>api/loans/{loan_id}/return</code></b>
+            <b><code>api/v1/loans/{loan_id}/return</code></b>
         </p>
                 <h4 class="fancy-heading-panel"><b>Headers</b></h4>
                                 <div style="padding-left: 28px; clear: unset;">
@@ -1986,7 +1986,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Content-Type"                data-endpoint="POSTapi-loans--loan_id--return"
+                              name="Content-Type"                data-endpoint="POSTapi-v1-loans--loan_id--return"
                value="application/json"
                data-component="header">
     <br>
@@ -1998,7 +1998,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Accept"                data-endpoint="POSTapi-loans--loan_id--return"
+                              name="Accept"                data-endpoint="POSTapi-v1-loans--loan_id--return"
                value="application/json"
                data-component="header">
     <br>
@@ -2011,7 +2011,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="number" style="display: none"
-               step="any"               name="loan_id"                data-endpoint="POSTapi-loans--loan_id--return"
+               step="any"               name="loan_id"                data-endpoint="POSTapi-v1-loans--loan_id--return"
                value="16"
                data-component="url">
     <br>
@@ -2019,27 +2019,27 @@ You can check the Dev Tools console for debugging information.</code></pre>
             </div>
                     </form>
 
-                    <h2 id="endpoints-GETapi-user">GET api/user</h2>
+                    <h2 id="endpoints-GETapi-v1-user">GET api/v1/user</h2>
 
 <p>
 </p>
 
 
 
-<span id="example-requests-GETapi-user">
+<span id="example-requests-GETapi-v1-user">
 <blockquote>Example request:</blockquote>
 
 
 <div class="bash-example">
     <pre><code class="language-bash">curl --request GET \
-    --get "http://localhost:8000/api/user" \
+    --get "http://localhost:8000/api/v1/user" \
     --header "Content-Type: application/json" \
     --header "Accept: application/json"</code></pre></div>
 
 
 <div class="javascript-example">
     <pre><code class="language-javascript">const url = new URL(
-    "http://localhost:8000/api/user"
+    "http://localhost:8000/api/v1/user"
 );
 
 const headers = {
@@ -2055,7 +2055,7 @@ fetch(url, {
 
 </span>
 
-<span id="example-responses-GETapi-user">
+<span id="example-responses-GETapi-v1-user">
             <blockquote>
             <p>Example response (401):</p>
         </blockquote>
@@ -2073,43 +2073,43 @@ access-control-allow-origin: *
 }</code>
  </pre>
     </span>
-<span id="execution-results-GETapi-user" hidden>
+<span id="execution-results-GETapi-v1-user" hidden>
     <blockquote>Received response<span
-                id="execution-response-status-GETapi-user"></span>:
+                id="execution-response-status-GETapi-v1-user"></span>:
     </blockquote>
-    <pre class="json"><code id="execution-response-content-GETapi-user"
+    <pre class="json"><code id="execution-response-content-GETapi-v1-user"
       data-empty-response-text="<Empty response>" style="max-height: 400px;"></code></pre>
 </span>
-<span id="execution-error-GETapi-user" hidden>
+<span id="execution-error-GETapi-v1-user" hidden>
     <blockquote>Request failed with error:</blockquote>
-    <pre><code id="execution-error-message-GETapi-user">
+    <pre><code id="execution-error-message-GETapi-v1-user">
 
 Tip: Check that you&#039;re properly connected to the network.
 If you&#039;re a maintainer of ths API, verify that your API is running and you&#039;ve enabled CORS.
 You can check the Dev Tools console for debugging information.</code></pre>
 </span>
-<form id="form-GETapi-user" data-method="GET"
-      data-path="api/user"
+<form id="form-GETapi-v1-user" data-method="GET"
+      data-path="api/v1/user"
       data-authed="0"
       data-hasfiles="0"
       data-isarraybody="0"
       autocomplete="off"
-      onsubmit="event.preventDefault(); executeTryOut('GETapi-user', this);">
+      onsubmit="event.preventDefault(); executeTryOut('GETapi-v1-user', this);">
     <h3>
         Request&nbsp;&nbsp;&nbsp;
                     <button type="button"
                     style="background-color: #8fbcd4; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-tryout-GETapi-user"
-                    onclick="tryItOut('GETapi-user');">Try it out ⚡
+                    id="btn-tryout-GETapi-v1-user"
+                    onclick="tryItOut('GETapi-v1-user');">Try it out ⚡
             </button>
             <button type="button"
                     style="background-color: #c97a7e; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-canceltryout-GETapi-user"
-                    onclick="cancelTryOut('GETapi-user');" hidden>Cancel 🛑
+                    id="btn-canceltryout-GETapi-v1-user"
+                    onclick="cancelTryOut('GETapi-v1-user');" hidden>Cancel 🛑
             </button>&nbsp;&nbsp;
             <button type="submit"
                     style="background-color: #6ac174; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-executetryout-GETapi-user"
+                    id="btn-executetryout-GETapi-v1-user"
                     data-initial-text="Send Request 💥"
                     data-loading-text="⏱ Sending..."
                     hidden>Send Request 💥
@@ -2117,7 +2117,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
             </h3>
             <p>
             <small class="badge badge-green">GET</small>
-            <b><code>api/user</code></b>
+            <b><code>api/v1/user</code></b>
         </p>
                 <h4 class="fancy-heading-panel"><b>Headers</b></h4>
                                 <div style="padding-left: 28px; clear: unset;">
@@ -2126,7 +2126,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Content-Type"                data-endpoint="GETapi-user"
+                              name="Content-Type"                data-endpoint="GETapi-v1-user"
                value="application/json"
                data-component="header">
     <br>
@@ -2138,7 +2138,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Accept"                data-endpoint="GETapi-user"
+                              name="Accept"                data-endpoint="GETapi-v1-user"
                value="application/json"
                data-component="header">
     <br>
@@ -2150,7 +2150,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
 
     
 
-                                <h2 id="users-GETapi-users">List users</h2>
+                                <h2 id="users-GETapi-v1-users">List users</h2>
 
 <p>
 <small class="badge badge-darkred">requires authentication</small>
@@ -2158,13 +2158,13 @@ You can check the Dev Tools console for debugging information.</code></pre>
 
 <p>Librarian only.</p>
 
-<span id="example-requests-GETapi-users">
+<span id="example-requests-GETapi-v1-users">
 <blockquote>Example request:</blockquote>
 
 
 <div class="bash-example">
     <pre><code class="language-bash">curl --request GET \
-    --get "http://localhost:8000/api/users?role=user&amp;search=jane" \
+    --get "http://localhost:8000/api/v1/users?role=user&amp;search=jane" \
     --header "Authorization: Bearer {YOUR_TOKEN}" \
     --header "Content-Type: application/json" \
     --header "Accept: application/json"</code></pre></div>
@@ -2172,7 +2172,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
 
 <div class="javascript-example">
     <pre><code class="language-javascript">const url = new URL(
-    "http://localhost:8000/api/users"
+    "http://localhost:8000/api/v1/users"
 );
 
 const params = {
@@ -2196,7 +2196,7 @@ fetch(url, {
 
 </span>
 
-<span id="example-responses-GETapi-users">
+<span id="example-responses-GETapi-v1-users">
             <blockquote>
             <p>Example response (401):</p>
         </blockquote>
@@ -2214,43 +2214,43 @@ access-control-allow-origin: *
 }</code>
  </pre>
     </span>
-<span id="execution-results-GETapi-users" hidden>
+<span id="execution-results-GETapi-v1-users" hidden>
     <blockquote>Received response<span
-                id="execution-response-status-GETapi-users"></span>:
+                id="execution-response-status-GETapi-v1-users"></span>:
     </blockquote>
-    <pre class="json"><code id="execution-response-content-GETapi-users"
+    <pre class="json"><code id="execution-response-content-GETapi-v1-users"
       data-empty-response-text="<Empty response>" style="max-height: 400px;"></code></pre>
 </span>
-<span id="execution-error-GETapi-users" hidden>
+<span id="execution-error-GETapi-v1-users" hidden>
     <blockquote>Request failed with error:</blockquote>
-    <pre><code id="execution-error-message-GETapi-users">
+    <pre><code id="execution-error-message-GETapi-v1-users">
 
 Tip: Check that you&#039;re properly connected to the network.
 If you&#039;re a maintainer of ths API, verify that your API is running and you&#039;ve enabled CORS.
 You can check the Dev Tools console for debugging information.</code></pre>
 </span>
-<form id="form-GETapi-users" data-method="GET"
-      data-path="api/users"
+<form id="form-GETapi-v1-users" data-method="GET"
+      data-path="api/v1/users"
       data-authed="1"
       data-hasfiles="0"
       data-isarraybody="0"
       autocomplete="off"
-      onsubmit="event.preventDefault(); executeTryOut('GETapi-users', this);">
+      onsubmit="event.preventDefault(); executeTryOut('GETapi-v1-users', this);">
     <h3>
         Request&nbsp;&nbsp;&nbsp;
                     <button type="button"
                     style="background-color: #8fbcd4; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-tryout-GETapi-users"
-                    onclick="tryItOut('GETapi-users');">Try it out ⚡
+                    id="btn-tryout-GETapi-v1-users"
+                    onclick="tryItOut('GETapi-v1-users');">Try it out ⚡
             </button>
             <button type="button"
                     style="background-color: #c97a7e; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-canceltryout-GETapi-users"
-                    onclick="cancelTryOut('GETapi-users');" hidden>Cancel 🛑
+                    id="btn-canceltryout-GETapi-v1-users"
+                    onclick="cancelTryOut('GETapi-v1-users');" hidden>Cancel 🛑
             </button>&nbsp;&nbsp;
             <button type="submit"
                     style="background-color: #6ac174; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-executetryout-GETapi-users"
+                    id="btn-executetryout-GETapi-v1-users"
                     data-initial-text="Send Request 💥"
                     data-loading-text="⏱ Sending..."
                     hidden>Send Request 💥
@@ -2258,7 +2258,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
             </h3>
             <p>
             <small class="badge badge-green">GET</small>
-            <b><code>api/users</code></b>
+            <b><code>api/v1/users</code></b>
         </p>
                 <h4 class="fancy-heading-panel"><b>Headers</b></h4>
                                 <div style="padding-left: 28px; clear: unset;">
@@ -2267,7 +2267,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Authorization" class="auth-value"               data-endpoint="GETapi-users"
+                              name="Authorization" class="auth-value"               data-endpoint="GETapi-v1-users"
                value="Bearer {YOUR_TOKEN}"
                data-component="header">
     <br>
@@ -2279,7 +2279,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Content-Type"                data-endpoint="GETapi-users"
+                              name="Content-Type"                data-endpoint="GETapi-v1-users"
                value="application/json"
                data-component="header">
     <br>
@@ -2291,7 +2291,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Accept"                data-endpoint="GETapi-users"
+                              name="Accept"                data-endpoint="GETapi-v1-users"
                value="application/json"
                data-component="header">
     <br>
@@ -2304,7 +2304,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
 <i>optional</i> &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="role"                data-endpoint="GETapi-users"
+                              name="role"                data-endpoint="GETapi-v1-users"
                value="user"
                data-component="query">
     <br>
@@ -2316,7 +2316,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
 <i>optional</i> &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="search"                data-endpoint="GETapi-users"
+                              name="search"                data-endpoint="GETapi-v1-users"
                value="jane"
                data-component="query">
     <br>
@@ -2324,7 +2324,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
             </div>
                 </form>
 
-                    <h2 id="users-POSTapi-users">Create a user</h2>
+                    <h2 id="users-POSTapi-v1-users">Create a user</h2>
 
 <p>
 <small class="badge badge-darkred">requires authentication</small>
@@ -2332,13 +2332,13 @@ You can check the Dev Tools console for debugging information.</code></pre>
 
 <p>Librarian only.</p>
 
-<span id="example-requests-POSTapi-users">
+<span id="example-requests-POSTapi-v1-users">
 <blockquote>Example request:</blockquote>
 
 
 <div class="bash-example">
     <pre><code class="language-bash">curl --request POST \
-    "http://localhost:8000/api/users" \
+    "http://localhost:8000/api/v1/users" \
     --header "Authorization: Bearer {YOUR_TOKEN}" \
     --header "Content-Type: application/json" \
     --header "Accept: application/json" \
@@ -2353,7 +2353,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
 
 <div class="javascript-example">
     <pre><code class="language-javascript">const url = new URL(
-    "http://localhost:8000/api/users"
+    "http://localhost:8000/api/v1/users"
 );
 
 const headers = {
@@ -2377,45 +2377,45 @@ fetch(url, {
 
 </span>
 
-<span id="example-responses-POSTapi-users">
+<span id="example-responses-POSTapi-v1-users">
 </span>
-<span id="execution-results-POSTapi-users" hidden>
+<span id="execution-results-POSTapi-v1-users" hidden>
     <blockquote>Received response<span
-                id="execution-response-status-POSTapi-users"></span>:
+                id="execution-response-status-POSTapi-v1-users"></span>:
     </blockquote>
-    <pre class="json"><code id="execution-response-content-POSTapi-users"
+    <pre class="json"><code id="execution-response-content-POSTapi-v1-users"
       data-empty-response-text="<Empty response>" style="max-height: 400px;"></code></pre>
 </span>
-<span id="execution-error-POSTapi-users" hidden>
+<span id="execution-error-POSTapi-v1-users" hidden>
     <blockquote>Request failed with error:</blockquote>
-    <pre><code id="execution-error-message-POSTapi-users">
+    <pre><code id="execution-error-message-POSTapi-v1-users">
 
 Tip: Check that you&#039;re properly connected to the network.
 If you&#039;re a maintainer of ths API, verify that your API is running and you&#039;ve enabled CORS.
 You can check the Dev Tools console for debugging information.</code></pre>
 </span>
-<form id="form-POSTapi-users" data-method="POST"
-      data-path="api/users"
+<form id="form-POSTapi-v1-users" data-method="POST"
+      data-path="api/v1/users"
       data-authed="1"
       data-hasfiles="0"
       data-isarraybody="0"
       autocomplete="off"
-      onsubmit="event.preventDefault(); executeTryOut('POSTapi-users', this);">
+      onsubmit="event.preventDefault(); executeTryOut('POSTapi-v1-users', this);">
     <h3>
         Request&nbsp;&nbsp;&nbsp;
                     <button type="button"
                     style="background-color: #8fbcd4; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-tryout-POSTapi-users"
-                    onclick="tryItOut('POSTapi-users');">Try it out ⚡
+                    id="btn-tryout-POSTapi-v1-users"
+                    onclick="tryItOut('POSTapi-v1-users');">Try it out ⚡
             </button>
             <button type="button"
                     style="background-color: #c97a7e; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-canceltryout-POSTapi-users"
-                    onclick="cancelTryOut('POSTapi-users');" hidden>Cancel 🛑
+                    id="btn-canceltryout-POSTapi-v1-users"
+                    onclick="cancelTryOut('POSTapi-v1-users');" hidden>Cancel 🛑
             </button>&nbsp;&nbsp;
             <button type="submit"
                     style="background-color: #6ac174; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-executetryout-POSTapi-users"
+                    id="btn-executetryout-POSTapi-v1-users"
                     data-initial-text="Send Request 💥"
                     data-loading-text="⏱ Sending..."
                     hidden>Send Request 💥
@@ -2423,7 +2423,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
             </h3>
             <p>
             <small class="badge badge-black">POST</small>
-            <b><code>api/users</code></b>
+            <b><code>api/v1/users</code></b>
         </p>
                 <h4 class="fancy-heading-panel"><b>Headers</b></h4>
                                 <div style="padding-left: 28px; clear: unset;">
@@ -2432,7 +2432,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Authorization" class="auth-value"               data-endpoint="POSTapi-users"
+                              name="Authorization" class="auth-value"               data-endpoint="POSTapi-v1-users"
                value="Bearer {YOUR_TOKEN}"
                data-component="header">
     <br>
@@ -2444,7 +2444,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Content-Type"                data-endpoint="POSTapi-users"
+                              name="Content-Type"                data-endpoint="POSTapi-v1-users"
                value="application/json"
                data-component="header">
     <br>
@@ -2456,7 +2456,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Accept"                data-endpoint="POSTapi-users"
+                              name="Accept"                data-endpoint="POSTapi-v1-users"
                value="application/json"
                data-component="header">
     <br>
@@ -2469,7 +2469,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="name"                data-endpoint="POSTapi-users"
+                              name="name"                data-endpoint="POSTapi-v1-users"
                value="Jane Reader"
                data-component="body">
     <br>
@@ -2481,7 +2481,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="email"                data-endpoint="POSTapi-users"
+                              name="email"                data-endpoint="POSTapi-v1-users"
                value="jane@books.com"
                data-component="body">
     <br>
@@ -2493,7 +2493,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="password"                data-endpoint="POSTapi-users"
+                              name="password"                data-endpoint="POSTapi-v1-users"
                value="secret123"
                data-component="body">
     <br>
@@ -2505,7 +2505,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="role"                data-endpoint="POSTapi-users"
+                              name="role"                data-endpoint="POSTapi-v1-users"
                value="user"
                data-component="body">
     <br>
@@ -2513,7 +2513,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
         </div>
         </form>
 
-                    <h2 id="users-GETapi-users--id-">View a user</h2>
+                    <h2 id="users-GETapi-v1-users--id-">View a user</h2>
 
 <p>
 <small class="badge badge-darkred">requires authentication</small>
@@ -2521,13 +2521,13 @@ You can check the Dev Tools console for debugging information.</code></pre>
 
 <p>Librarians can view anyone. Users can view only themselves.</p>
 
-<span id="example-requests-GETapi-users--id-">
+<span id="example-requests-GETapi-v1-users--id-">
 <blockquote>Example request:</blockquote>
 
 
 <div class="bash-example">
     <pre><code class="language-bash">curl --request GET \
-    --get "http://localhost:8000/api/users/1" \
+    --get "http://localhost:8000/api/v1/users/1" \
     --header "Authorization: Bearer {YOUR_TOKEN}" \
     --header "Content-Type: application/json" \
     --header "Accept: application/json"</code></pre></div>
@@ -2535,7 +2535,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
 
 <div class="javascript-example">
     <pre><code class="language-javascript">const url = new URL(
-    "http://localhost:8000/api/users/1"
+    "http://localhost:8000/api/v1/users/1"
 );
 
 const headers = {
@@ -2552,7 +2552,7 @@ fetch(url, {
 
 </span>
 
-<span id="example-responses-GETapi-users--id-">
+<span id="example-responses-GETapi-v1-users--id-">
             <blockquote>
             <p>Example response (401):</p>
         </blockquote>
@@ -2570,43 +2570,43 @@ access-control-allow-origin: *
 }</code>
  </pre>
     </span>
-<span id="execution-results-GETapi-users--id-" hidden>
+<span id="execution-results-GETapi-v1-users--id-" hidden>
     <blockquote>Received response<span
-                id="execution-response-status-GETapi-users--id-"></span>:
+                id="execution-response-status-GETapi-v1-users--id-"></span>:
     </blockquote>
-    <pre class="json"><code id="execution-response-content-GETapi-users--id-"
+    <pre class="json"><code id="execution-response-content-GETapi-v1-users--id-"
       data-empty-response-text="<Empty response>" style="max-height: 400px;"></code></pre>
 </span>
-<span id="execution-error-GETapi-users--id-" hidden>
+<span id="execution-error-GETapi-v1-users--id-" hidden>
     <blockquote>Request failed with error:</blockquote>
-    <pre><code id="execution-error-message-GETapi-users--id-">
+    <pre><code id="execution-error-message-GETapi-v1-users--id-">
 
 Tip: Check that you&#039;re properly connected to the network.
 If you&#039;re a maintainer of ths API, verify that your API is running and you&#039;ve enabled CORS.
 You can check the Dev Tools console for debugging information.</code></pre>
 </span>
-<form id="form-GETapi-users--id-" data-method="GET"
-      data-path="api/users/{id}"
+<form id="form-GETapi-v1-users--id-" data-method="GET"
+      data-path="api/v1/users/{id}"
       data-authed="1"
       data-hasfiles="0"
       data-isarraybody="0"
       autocomplete="off"
-      onsubmit="event.preventDefault(); executeTryOut('GETapi-users--id-', this);">
+      onsubmit="event.preventDefault(); executeTryOut('GETapi-v1-users--id-', this);">
     <h3>
         Request&nbsp;&nbsp;&nbsp;
                     <button type="button"
                     style="background-color: #8fbcd4; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-tryout-GETapi-users--id-"
-                    onclick="tryItOut('GETapi-users--id-');">Try it out ⚡
+                    id="btn-tryout-GETapi-v1-users--id-"
+                    onclick="tryItOut('GETapi-v1-users--id-');">Try it out ⚡
             </button>
             <button type="button"
                     style="background-color: #c97a7e; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-canceltryout-GETapi-users--id-"
-                    onclick="cancelTryOut('GETapi-users--id-');" hidden>Cancel 🛑
+                    id="btn-canceltryout-GETapi-v1-users--id-"
+                    onclick="cancelTryOut('GETapi-v1-users--id-');" hidden>Cancel 🛑
             </button>&nbsp;&nbsp;
             <button type="submit"
                     style="background-color: #6ac174; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-executetryout-GETapi-users--id-"
+                    id="btn-executetryout-GETapi-v1-users--id-"
                     data-initial-text="Send Request 💥"
                     data-loading-text="⏱ Sending..."
                     hidden>Send Request 💥
@@ -2614,7 +2614,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
             </h3>
             <p>
             <small class="badge badge-green">GET</small>
-            <b><code>api/users/{id}</code></b>
+            <b><code>api/v1/users/{id}</code></b>
         </p>
                 <h4 class="fancy-heading-panel"><b>Headers</b></h4>
                                 <div style="padding-left: 28px; clear: unset;">
@@ -2623,7 +2623,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Authorization" class="auth-value"               data-endpoint="GETapi-users--id-"
+                              name="Authorization" class="auth-value"               data-endpoint="GETapi-v1-users--id-"
                value="Bearer {YOUR_TOKEN}"
                data-component="header">
     <br>
@@ -2635,7 +2635,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Content-Type"                data-endpoint="GETapi-users--id-"
+                              name="Content-Type"                data-endpoint="GETapi-v1-users--id-"
                value="application/json"
                data-component="header">
     <br>
@@ -2647,7 +2647,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Accept"                data-endpoint="GETapi-users--id-"
+                              name="Accept"                data-endpoint="GETapi-v1-users--id-"
                value="application/json"
                data-component="header">
     <br>
@@ -2660,7 +2660,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="number" style="display: none"
-               step="any"               name="id"                data-endpoint="GETapi-users--id-"
+               step="any"               name="id"                data-endpoint="GETapi-v1-users--id-"
                value="1"
                data-component="url">
     <br>
@@ -2668,7 +2668,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
             </div>
                     </form>
 
-                    <h2 id="users-PUTapi-users--id-">Update a user</h2>
+                    <h2 id="users-PUTapi-v1-users--id-">Update a user</h2>
 
 <p>
 <small class="badge badge-darkred">requires authentication</small>
@@ -2676,13 +2676,13 @@ You can check the Dev Tools console for debugging information.</code></pre>
 
 <p>Librarian only. Send only the fields you want to change.</p>
 
-<span id="example-requests-PUTapi-users--id-">
+<span id="example-requests-PUTapi-v1-users--id-">
 <blockquote>Example request:</blockquote>
 
 
 <div class="bash-example">
     <pre><code class="language-bash">curl --request PUT \
-    "http://localhost:8000/api/users/1" \
+    "http://localhost:8000/api/v1/users/1" \
     --header "Authorization: Bearer {YOUR_TOKEN}" \
     --header "Content-Type: application/json" \
     --header "Accept: application/json" \
@@ -2697,7 +2697,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
 
 <div class="javascript-example">
     <pre><code class="language-javascript">const url = new URL(
-    "http://localhost:8000/api/users/1"
+    "http://localhost:8000/api/v1/users/1"
 );
 
 const headers = {
@@ -2721,45 +2721,45 @@ fetch(url, {
 
 </span>
 
-<span id="example-responses-PUTapi-users--id-">
+<span id="example-responses-PUTapi-v1-users--id-">
 </span>
-<span id="execution-results-PUTapi-users--id-" hidden>
+<span id="execution-results-PUTapi-v1-users--id-" hidden>
     <blockquote>Received response<span
-                id="execution-response-status-PUTapi-users--id-"></span>:
+                id="execution-response-status-PUTapi-v1-users--id-"></span>:
     </blockquote>
-    <pre class="json"><code id="execution-response-content-PUTapi-users--id-"
+    <pre class="json"><code id="execution-response-content-PUTapi-v1-users--id-"
       data-empty-response-text="<Empty response>" style="max-height: 400px;"></code></pre>
 </span>
-<span id="execution-error-PUTapi-users--id-" hidden>
+<span id="execution-error-PUTapi-v1-users--id-" hidden>
     <blockquote>Request failed with error:</blockquote>
-    <pre><code id="execution-error-message-PUTapi-users--id-">
+    <pre><code id="execution-error-message-PUTapi-v1-users--id-">
 
 Tip: Check that you&#039;re properly connected to the network.
 If you&#039;re a maintainer of ths API, verify that your API is running and you&#039;ve enabled CORS.
 You can check the Dev Tools console for debugging information.</code></pre>
 </span>
-<form id="form-PUTapi-users--id-" data-method="PUT"
-      data-path="api/users/{id}"
+<form id="form-PUTapi-v1-users--id-" data-method="PUT"
+      data-path="api/v1/users/{id}"
       data-authed="1"
       data-hasfiles="0"
       data-isarraybody="0"
       autocomplete="off"
-      onsubmit="event.preventDefault(); executeTryOut('PUTapi-users--id-', this);">
+      onsubmit="event.preventDefault(); executeTryOut('PUTapi-v1-users--id-', this);">
     <h3>
         Request&nbsp;&nbsp;&nbsp;
                     <button type="button"
                     style="background-color: #8fbcd4; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-tryout-PUTapi-users--id-"
-                    onclick="tryItOut('PUTapi-users--id-');">Try it out ⚡
+                    id="btn-tryout-PUTapi-v1-users--id-"
+                    onclick="tryItOut('PUTapi-v1-users--id-');">Try it out ⚡
             </button>
             <button type="button"
                     style="background-color: #c97a7e; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-canceltryout-PUTapi-users--id-"
-                    onclick="cancelTryOut('PUTapi-users--id-');" hidden>Cancel 🛑
+                    id="btn-canceltryout-PUTapi-v1-users--id-"
+                    onclick="cancelTryOut('PUTapi-v1-users--id-');" hidden>Cancel 🛑
             </button>&nbsp;&nbsp;
             <button type="submit"
                     style="background-color: #6ac174; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-executetryout-PUTapi-users--id-"
+                    id="btn-executetryout-PUTapi-v1-users--id-"
                     data-initial-text="Send Request 💥"
                     data-loading-text="⏱ Sending..."
                     hidden>Send Request 💥
@@ -2767,11 +2767,11 @@ You can check the Dev Tools console for debugging information.</code></pre>
             </h3>
             <p>
             <small class="badge badge-darkblue">PUT</small>
-            <b><code>api/users/{id}</code></b>
+            <b><code>api/v1/users/{id}</code></b>
         </p>
             <p>
             <small class="badge badge-purple">PATCH</small>
-            <b><code>api/users/{id}</code></b>
+            <b><code>api/v1/users/{id}</code></b>
         </p>
                 <h4 class="fancy-heading-panel"><b>Headers</b></h4>
                                 <div style="padding-left: 28px; clear: unset;">
@@ -2780,7 +2780,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Authorization" class="auth-value"               data-endpoint="PUTapi-users--id-"
+                              name="Authorization" class="auth-value"               data-endpoint="PUTapi-v1-users--id-"
                value="Bearer {YOUR_TOKEN}"
                data-component="header">
     <br>
@@ -2792,7 +2792,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Content-Type"                data-endpoint="PUTapi-users--id-"
+                              name="Content-Type"                data-endpoint="PUTapi-v1-users--id-"
                value="application/json"
                data-component="header">
     <br>
@@ -2804,7 +2804,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Accept"                data-endpoint="PUTapi-users--id-"
+                              name="Accept"                data-endpoint="PUTapi-v1-users--id-"
                value="application/json"
                data-component="header">
     <br>
@@ -2817,7 +2817,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="number" style="display: none"
-               step="any"               name="id"                data-endpoint="PUTapi-users--id-"
+               step="any"               name="id"                data-endpoint="PUTapi-v1-users--id-"
                value="1"
                data-component="url">
     <br>
@@ -2830,7 +2830,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
 <i>optional</i> &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="name"                data-endpoint="PUTapi-users--id-"
+                              name="name"                data-endpoint="PUTapi-v1-users--id-"
                value="Jane Reader"
                data-component="body">
     <br>
@@ -2842,7 +2842,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
 <i>optional</i> &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="email"                data-endpoint="PUTapi-users--id-"
+                              name="email"                data-endpoint="PUTapi-v1-users--id-"
                value="jane@books.com"
                data-component="body">
     <br>
@@ -2854,7 +2854,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
 <i>optional</i> &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="password"                data-endpoint="PUTapi-users--id-"
+                              name="password"                data-endpoint="PUTapi-v1-users--id-"
                value="|]|{+-"
                data-component="body">
     <br>
@@ -2866,7 +2866,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
 <i>optional</i> &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="role"                data-endpoint="PUTapi-users--id-"
+                              name="role"                data-endpoint="PUTapi-v1-users--id-"
                value="user"
                data-component="body">
     <br>
@@ -2874,7 +2874,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
         </div>
         </form>
 
-                    <h2 id="users-DELETEapi-users--id-">Delete a user</h2>
+                    <h2 id="users-DELETEapi-v1-users--id-">Delete a user</h2>
 
 <p>
 <small class="badge badge-darkred">requires authentication</small>
@@ -2882,13 +2882,13 @@ You can check the Dev Tools console for debugging information.</code></pre>
 
 <p>Librarian only. Not allowed for yourself, or for users with unreturned books.</p>
 
-<span id="example-requests-DELETEapi-users--id-">
+<span id="example-requests-DELETEapi-v1-users--id-">
 <blockquote>Example request:</blockquote>
 
 
 <div class="bash-example">
     <pre><code class="language-bash">curl --request DELETE \
-    "http://localhost:8000/api/users/1" \
+    "http://localhost:8000/api/v1/users/1" \
     --header "Authorization: Bearer {YOUR_TOKEN}" \
     --header "Content-Type: application/json" \
     --header "Accept: application/json"</code></pre></div>
@@ -2896,7 +2896,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
 
 <div class="javascript-example">
     <pre><code class="language-javascript">const url = new URL(
-    "http://localhost:8000/api/users/1"
+    "http://localhost:8000/api/v1/users/1"
 );
 
 const headers = {
@@ -2913,45 +2913,45 @@ fetch(url, {
 
 </span>
 
-<span id="example-responses-DELETEapi-users--id-">
+<span id="example-responses-DELETEapi-v1-users--id-">
 </span>
-<span id="execution-results-DELETEapi-users--id-" hidden>
+<span id="execution-results-DELETEapi-v1-users--id-" hidden>
     <blockquote>Received response<span
-                id="execution-response-status-DELETEapi-users--id-"></span>:
+                id="execution-response-status-DELETEapi-v1-users--id-"></span>:
     </blockquote>
-    <pre class="json"><code id="execution-response-content-DELETEapi-users--id-"
+    <pre class="json"><code id="execution-response-content-DELETEapi-v1-users--id-"
       data-empty-response-text="<Empty response>" style="max-height: 400px;"></code></pre>
 </span>
-<span id="execution-error-DELETEapi-users--id-" hidden>
+<span id="execution-error-DELETEapi-v1-users--id-" hidden>
     <blockquote>Request failed with error:</blockquote>
-    <pre><code id="execution-error-message-DELETEapi-users--id-">
+    <pre><code id="execution-error-message-DELETEapi-v1-users--id-">
 
 Tip: Check that you&#039;re properly connected to the network.
 If you&#039;re a maintainer of ths API, verify that your API is running and you&#039;ve enabled CORS.
 You can check the Dev Tools console for debugging information.</code></pre>
 </span>
-<form id="form-DELETEapi-users--id-" data-method="DELETE"
-      data-path="api/users/{id}"
+<form id="form-DELETEapi-v1-users--id-" data-method="DELETE"
+      data-path="api/v1/users/{id}"
       data-authed="1"
       data-hasfiles="0"
       data-isarraybody="0"
       autocomplete="off"
-      onsubmit="event.preventDefault(); executeTryOut('DELETEapi-users--id-', this);">
+      onsubmit="event.preventDefault(); executeTryOut('DELETEapi-v1-users--id-', this);">
     <h3>
         Request&nbsp;&nbsp;&nbsp;
                     <button type="button"
                     style="background-color: #8fbcd4; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-tryout-DELETEapi-users--id-"
-                    onclick="tryItOut('DELETEapi-users--id-');">Try it out ⚡
+                    id="btn-tryout-DELETEapi-v1-users--id-"
+                    onclick="tryItOut('DELETEapi-v1-users--id-');">Try it out ⚡
             </button>
             <button type="button"
                     style="background-color: #c97a7e; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-canceltryout-DELETEapi-users--id-"
-                    onclick="cancelTryOut('DELETEapi-users--id-');" hidden>Cancel 🛑
+                    id="btn-canceltryout-DELETEapi-v1-users--id-"
+                    onclick="cancelTryOut('DELETEapi-v1-users--id-');" hidden>Cancel 🛑
             </button>&nbsp;&nbsp;
             <button type="submit"
                     style="background-color: #6ac174; padding: 5px 10px; border-radius: 5px; border-width: thin;"
-                    id="btn-executetryout-DELETEapi-users--id-"
+                    id="btn-executetryout-DELETEapi-v1-users--id-"
                     data-initial-text="Send Request 💥"
                     data-loading-text="⏱ Sending..."
                     hidden>Send Request 💥
@@ -2959,7 +2959,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
             </h3>
             <p>
             <small class="badge badge-red">DELETE</small>
-            <b><code>api/users/{id}</code></b>
+            <b><code>api/v1/users/{id}</code></b>
         </p>
                 <h4 class="fancy-heading-panel"><b>Headers</b></h4>
                                 <div style="padding-left: 28px; clear: unset;">
@@ -2968,7 +2968,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Authorization" class="auth-value"               data-endpoint="DELETEapi-users--id-"
+                              name="Authorization" class="auth-value"               data-endpoint="DELETEapi-v1-users--id-"
                value="Bearer {YOUR_TOKEN}"
                data-component="header">
     <br>
@@ -2980,7 +2980,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Content-Type"                data-endpoint="DELETEapi-users--id-"
+                              name="Content-Type"                data-endpoint="DELETEapi-v1-users--id-"
                value="application/json"
                data-component="header">
     <br>
@@ -2992,7 +2992,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="text" style="display: none"
-                              name="Accept"                data-endpoint="DELETEapi-users--id-"
+                              name="Accept"                data-endpoint="DELETEapi-v1-users--id-"
                value="application/json"
                data-component="header">
     <br>
@@ -3005,7 +3005,7 @@ You can check the Dev Tools console for debugging information.</code></pre>
  &nbsp;
  &nbsp;
                 <input type="number" style="display: none"
-               step="any"               name="id"                data-endpoint="DELETEapi-users--id-"
+               step="any"               name="id"                data-endpoint="DELETEapi-v1-users--id-"
                value="1"
                data-component="url">
     <br>
